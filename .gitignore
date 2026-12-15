@@ -1,0 +1,21 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Large pretrained checkpoints (auto-downloaded on first run)
+ckpts/
+*.ckpt
+*.tar.gz
+
+# Third-party reference clones
+external/
+
+# Temporary / OS files
+.DS_Store
+results/_sanity_*/
+results/chemeleon_mvp/
+results/mvp_bench_chemeleon/

@@ -1,0 +1,3882 @@
+{
+  "system": "Ti2O4_0GPa",
+  "formula": "Ti2O4",
+  "pressure_gpa": 0.0,
+  "n_base": 60,
+  "n_eddp_screen": 150,
+  "n_eddp_verify": 25,
+  "h_global_min_ev_at": -8.971302640690892,
+  "rss_mace": {
+    "h_min": -8.936015568528823,
+    "hit_rate_50mev": 0.06666666666666667,
+    "unique_low_e_100mev": 1,
+    "wall_time_s": 84.29389149998315,
+    "sg_degrade_rate": 0.10204081632653061,
+    "high_sym_01_rate": 0.7959183673469388,
+    "high_sym_001_rate": 0.7755102040816326,
+    "records": [
+      {
+        "idx": 0,
+        "valid": true,
+        "h_pa": -7.974975389172372,
+        "nsteps": 55,
+        "cum_time_s": 3.254942832980305,
+        "sg": {
+          "sg_01": "I4/mmm",
+          "sg_num_01": 139,
+          "sg_001": "I4/mmm",
+          "sg_num_001": 139,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 1,
+        "valid": true,
+        "h_pa": -8.018718057524387,
+        "nsteps": 11,
+        "cum_time_s": 3.582724833046086,
+        "sg": {
+          "sg_01": "P4/mmm",
+          "sg_num_01": 123,
+          "sg_001": "P4/mmm",
+          "sg_num_001": 123,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 2,
+        "valid": true,
+        "h_pa": -6.067251250098951,
+        "nsteps": 55,
+        "cum_time_s": 5.332622917019762,
+        "sg": {
+          "sg_01": "P2/m",
+          "sg_num_01": 10,
+          "sg_001": "P2/m",
+          "sg_num_001": 10,
+          "crystal_system_01": "monoclinic",
+          "crystal_system_001": "monoclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 3,
+        "valid": true,
+        "h_pa": -8.111090112663174,
+        "nsteps": 26,
+        "cum_time_s": 6.1325730830430984,
+        "sg": {
+          "sg_01": "I4/mmm",
+          "sg_num_01": 139,
+          "sg_001": "I4/mmm",
+          "sg_num_001": 139,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 4,
+        "valid": true,
+        "h_pa": -8.334969856636608,
+        "nsteps": 55,
+        "cum_time_s": 8.101815500063822,
+        "sg": {
+          "sg_01": "P4/mmm",
+          "sg_num_01": 123,
+          "sg_001": "P4/mmm",
+          "sg_num_001": 123,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 5,
+        "valid": true,
+        "h_pa": -8.334948467351898,
+        "nsteps": 51,
+        "cum_time_s": 9.8684620000422,
+        "sg": {
+          "sg_01": "P4/mmm",
+          "sg_num_01": 123,
+          "sg_001": "P4/mmm",
+          "sg_num_001": 123,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 6,
+        "valid": true,
+        "h_pa": -6.832830607838143,
+        "nsteps": 14,
+        "cum_time_s": 10.308417499996722,
+        "sg": {
+          "sg_01": "P6/mmm",
+          "sg_num_01": 191,
+          "sg_001": "P6/mmm",
+          "sg_num_001": 191,
+          "crystal_system_01": "hexagonal",
+          "crystal_system_001": "hexagonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 7,
+        "valid": true,
+        "h_pa": -8.110993818073231,
+        "nsteps": 50,
+        "cum_time_s": 11.861557041993365,
+        "sg": {
+          "sg_01": "I4/mmm",
+          "sg_num_01": 139,
+          "sg_001": "I4/mmm",
+          "sg_num_001": 139,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 8,
+        "valid": true,
+        "h_pa": -8.486972987705895,
+        "nsteps": 55,
+        "cum_time_s": 13.725775875034742,
+        "sg": {
+          "sg_01": "C2/m",
+          "sg_num_01": 12,
+          "sg_001": "C2/m",
+          "sg_num_001": 12,
+          "crystal_system_01": "monoclinic",
+          "crystal_system_001": "monoclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 9,
+        "valid": true,
+        "h_pa": -6.261592665725942,
+        "nsteps": 35,
+        "cum_time_s": 14.794916916987859,
+        "sg": {
+          "sg_01": "P6_3/mmc",
+          "sg_num_01": 194,
+          "sg_001": "P6_3/mmc",
+          "sg_num_001": 194,
+          "crystal_system_01": "hexagonal",
+          "crystal_system_001": "hexagonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 10,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 16.499322375049815,
+        "sg": null
+      },
+      {
+        "idx": 11,
+        "valid": true,
+        "h_pa": -8.20525782615139,
+        "nsteps": 11,
+        "cum_time_s": 16.889754291973077,
+        "sg": {
+          "sg_01": "P6/mmm",
+          "sg_num_01": 191,
+          "sg_001": "P6/mmm",
+          "sg_num_001": 191,
+          "crystal_system_01": "hexagonal",
+          "crystal_system_001": "hexagonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 12,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 18.926156457979232,
+        "sg": null
+      },
+      {
+        "idx": 13,
+        "valid": true,
+        "h_pa": -6.940190267662782,
+        "nsteps": 55,
+        "cum_time_s": 20.260686708032154,
+        "sg": {
+          "sg_01": "P2/m",
+          "sg_num_01": 10,
+          "sg_001": "P2/m",
+          "sg_num_001": 10,
+          "crystal_system_01": "monoclinic",
+          "crystal_system_001": "monoclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 14,
+        "valid": true,
+        "h_pa": -8.706330281734195,
+        "nsteps": 55,
+        "cum_time_s": 21.94104291696567,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 15,
+        "valid": true,
+        "h_pa": -7.8296314298903305,
+        "nsteps": 45,
+        "cum_time_s": 23.3257326669991,
+        "sg": {
+          "sg_01": "Pmmm",
+          "sg_num_01": 47,
+          "sg_001": "P-1",
+          "sg_num_001": 2,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 16,
+        "valid": true,
+        "h_pa": -8.932551810870569,
+        "nsteps": 55,
+        "cum_time_s": 25.07766983297188,
+        "sg": {
+          "sg_01": "Pnnm",
+          "sg_num_01": 58,
+          "sg_001": "P2_1/c",
+          "sg_num_001": 14,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 17,
+        "valid": true,
+        "h_pa": -8.11110867318094,
+        "nsteps": 28,
+        "cum_time_s": 25.94788383296691,
+        "sg": {
+          "sg_01": "I4/mmm",
+          "sg_num_01": 139,
+          "sg_001": "I4/mmm",
+          "sg_num_001": 139,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 18,
+        "valid": true,
+        "h_pa": -8.222646790430858,
+        "nsteps": 35,
+        "cum_time_s": 26.917703374987468,
+        "sg": {
+          "sg_01": "I4/mmm",
+          "sg_num_01": 139,
+          "sg_001": "I4/mmm",
+          "sg_num_001": 139,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 19,
+        "valid": true,
+        "h_pa": -7.695501396356465,
+        "nsteps": 23,
+        "cum_time_s": 27.62005837506149,
+        "sg": {
+          "sg_01": "P6/mmm",
+          "sg_num_01": 191,
+          "sg_001": "P6/mmm",
+          "sg_num_001": 191,
+          "crystal_system_01": "hexagonal",
+          "crystal_system_001": "hexagonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 20,
+        "valid": true,
+        "h_pa": -8.11080887579326,
+        "nsteps": 31,
+        "cum_time_s": 28.49086608295329,
+        "sg": {
+          "sg_01": "I4/mmm",
+          "sg_num_01": 139,
+          "sg_001": "I4/mmm",
+          "sg_num_001": 139,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 21,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 30.79902833304368,
+        "sg": null
+      },
+      {
+        "idx": 22,
+        "valid": true,
+        "h_pa": -8.011825235295847,
+        "nsteps": 52,
+        "cum_time_s": 32.06643700005952,
+        "sg": {
+          "sg_01": "C2/m",
+          "sg_num_01": 12,
+          "sg_001": "C2/m",
+          "sg_num_001": 12,
+          "crystal_system_01": "monoclinic",
+          "crystal_system_001": "monoclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 23,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 33.74315212504007,
+        "sg": null
+      },
+      {
+        "idx": 24,
+        "valid": true,
+        "h_pa": -7.835450041496034,
+        "nsteps": 55,
+        "cum_time_s": 35.37453983305022,
+        "sg": {
+          "sg_01": "Pmmm",
+          "sg_num_01": 47,
+          "sg_001": "Pmmm",
+          "sg_num_001": 47,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 25,
+        "valid": true,
+        "h_pa": -6.886145677275004,
+        "nsteps": 13,
+        "cum_time_s": 35.76744837500155,
+        "sg": {
+          "sg_01": "P6/mmm",
+          "sg_num_01": 191,
+          "sg_001": "P6/mmm",
+          "sg_num_001": 191,
+          "crystal_system_01": "hexagonal",
+          "crystal_system_001": "hexagonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 26,
+        "valid": true,
+        "h_pa": -4.318033385147314,
+        "nsteps": 20,
+        "cum_time_s": 36.35404866700992,
+        "sg": {
+          "sg_01": "I4/mmm",
+          "sg_num_01": 139,
+          "sg_001": "I4/mmm",
+          "sg_num_001": 139,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 27,
+        "valid": true,
+        "h_pa": -8.016156130984873,
+        "nsteps": 55,
+        "cum_time_s": 38.00277875002939,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 28,
+        "valid": true,
+        "h_pa": -8.676146299169512,
+        "nsteps": 42,
+        "cum_time_s": 39.469842458027415,
+        "sg": {
+          "sg_01": "Fm-3m",
+          "sg_num_01": 225,
+          "sg_001": "Fm-3m",
+          "sg_num_001": 225,
+          "crystal_system_01": "cubic",
+          "crystal_system_001": "cubic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 29,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 41.92677174997516,
+        "sg": null
+      },
+      {
+        "idx": 30,
+        "valid": true,
+        "h_pa": -8.673819316154347,
+        "nsteps": 55,
+        "cum_time_s": 43.6406419579871,
+        "sg": {
+          "sg_01": "P-1",
+          "sg_num_01": 2,
+          "sg_001": "P-1",
+          "sg_num_001": 2,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 31,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 45.709643958020024,
+        "sg": null
+      },
+      {
+        "idx": 32,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 47.93347733304836,
+        "sg": null
+      },
+      {
+        "idx": 33,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 49.524682124960236,
+        "sg": null
+      },
+      {
+        "idx": 34,
+        "valid": true,
+        "h_pa": -8.742116255696194,
+        "nsteps": 55,
+        "cum_time_s": 51.307186917052604,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 35,
+        "valid": true,
+        "h_pa": -8.676154079859495,
+        "nsteps": 41,
+        "cum_time_s": 52.83129891694989,
+        "sg": {
+          "sg_01": "Fm-3m",
+          "sg_num_01": 225,
+          "sg_001": "Fm-3m",
+          "sg_num_001": 225,
+          "crystal_system_01": "cubic",
+          "crystal_system_001": "cubic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 36,
+        "valid": true,
+        "h_pa": -8.78968683445051,
+        "nsteps": 55,
+        "cum_time_s": 54.60824987501837,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 37,
+        "valid": true,
+        "h_pa": -8.800507454892301,
+        "nsteps": 55,
+        "cum_time_s": 56.20278429205064,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 38,
+        "valid": true,
+        "h_pa": -8.484350271802091,
+        "nsteps": 55,
+        "cum_time_s": 57.732659542001784,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 39,
+        "valid": true,
+        "h_pa": -8.158925165011572,
+        "nsteps": 49,
+        "cum_time_s": 59.26681370800361,
+        "sg": {
+          "sg_01": "C2/m",
+          "sg_num_01": 12,
+          "sg_001": "C2/m",
+          "sg_num_001": 12,
+          "crystal_system_01": "monoclinic",
+          "crystal_system_001": "monoclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 40,
+        "valid": true,
+        "h_pa": -8.935591054900636,
+        "nsteps": 47,
+        "cum_time_s": 60.76033170800656,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 41,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 62.53255295800045,
+        "sg": null
+      },
+      {
+        "idx": 42,
+        "valid": true,
+        "h_pa": -8.333842415113589,
+        "nsteps": 55,
+        "cum_time_s": 64.32473495800514,
+        "sg": {
+          "sg_01": "P4/mmm",
+          "sg_num_01": 123,
+          "sg_001": "P4/mmm",
+          "sg_num_001": 123,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 43,
+        "valid": true,
+        "h_pa": -7.063231858144435,
+        "nsteps": 24,
+        "cum_time_s": 65.13118945795577,
+        "sg": {
+          "sg_01": "P4/mmm",
+          "sg_num_01": 123,
+          "sg_001": "P4/mmm",
+          "sg_num_001": 123,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 44,
+        "valid": true,
+        "h_pa": -7.695513691552359,
+        "nsteps": 13,
+        "cum_time_s": 65.53660020802636,
+        "sg": {
+          "sg_01": "P6/mmm",
+          "sg_num_01": 191,
+          "sg_001": "P6/mmm",
+          "sg_num_001": 191,
+          "crystal_system_01": "hexagonal",
+          "crystal_system_001": "hexagonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 45,
+        "valid": true,
+        "h_pa": -7.695526570149773,
+        "nsteps": 29,
+        "cum_time_s": 66.45164883299731,
+        "sg": {
+          "sg_01": "P6/mmm",
+          "sg_num_01": 191,
+          "sg_001": "P6/mmm",
+          "sg_num_001": 191,
+          "crystal_system_01": "hexagonal",
+          "crystal_system_001": "hexagonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 46,
+        "valid": true,
+        "h_pa": -7.471986919089919,
+        "nsteps": 55,
+        "cum_time_s": 68.27302866696846,
+        "sg": {
+          "sg_01": "P-1",
+          "sg_num_01": 2,
+          "sg_001": "P-1",
+          "sg_num_001": 2,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 47,
+        "valid": true,
+        "h_pa": -8.261486965495036,
+        "nsteps": 55,
+        "cum_time_s": 69.83810024999548,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 48,
+        "valid": true,
+        "h_pa": -8.676162622700822,
+        "nsteps": 50,
+        "cum_time_s": 71.47194454201963,
+        "sg": {
+          "sg_01": "Fm-3m",
+          "sg_num_01": 225,
+          "sg_001": "Fm-3m",
+          "sg_num_001": 225,
+          "crystal_system_01": "cubic",
+          "crystal_system_001": "cubic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 49,
+        "valid": true,
+        "h_pa": -4.318029502976203,
+        "nsteps": 14,
+        "cum_time_s": 71.9128525829874,
+        "sg": {
+          "sg_01": "I4/mmm",
+          "sg_num_01": 139,
+          "sg_001": "I4/mmm",
+          "sg_num_001": 139,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 50,
+        "valid": true,
+        "h_pa": -8.935867181925621,
+        "nsteps": 33,
+        "cum_time_s": 73.06847595795989,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 51,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 24,
+        "cum_time_s": 73.76417583297007,
+        "sg": null
+      },
+      {
+        "idx": 52,
+        "valid": true,
+        "h_pa": -8.109535732446224,
+        "nsteps": 55,
+        "cum_time_s": 75.56187054200564,
+        "sg": {
+          "sg_01": "P6_3/mmc",
+          "sg_num_01": 194,
+          "sg_001": "P6_3/mmc",
+          "sg_num_001": 194,
+          "crystal_system_01": "hexagonal",
+          "crystal_system_001": "hexagonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 53,
+        "valid": true,
+        "h_pa": -7.633161121632742,
+        "nsteps": 24,
+        "cum_time_s": 76.2906103329733,
+        "sg": {
+          "sg_01": "P6/mmm",
+          "sg_num_01": 191,
+          "sg_001": "P6/mmm",
+          "sg_num_001": 191,
+          "crystal_system_01": "hexagonal",
+          "crystal_system_001": "hexagonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 54,
+        "valid": true,
+        "h_pa": -7.148482624090177,
+        "nsteps": 21,
+        "cum_time_s": 76.9973892919952,
+        "sg": {
+          "sg_01": "P6/mmm",
+          "sg_num_01": 191,
+          "sg_001": "P6/mmm",
+          "sg_num_001": 191,
+          "crystal_system_01": "hexagonal",
+          "crystal_system_001": "hexagonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 55,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 78.67467441700865,
+        "sg": null
+      },
+      {
+        "idx": 56,
+        "valid": true,
+        "h_pa": -8.827723867751219,
+        "nsteps": 55,
+        "cum_time_s": 80.39658970804885,
+        "sg": {
+          "sg_01": "C2/m",
+          "sg_num_01": 12,
+          "sg_001": "C2/m",
+          "sg_num_001": 12,
+          "crystal_system_01": "monoclinic",
+          "crystal_system_001": "monoclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 57,
+        "valid": true,
+        "h_pa": -8.813176108378693,
+        "nsteps": 55,
+        "cum_time_s": 82.13355991698336,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 58,
+        "valid": true,
+        "h_pa": -8.936015568528823,
+        "nsteps": 12,
+        "cum_time_s": 82.56587024999317,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "P4_2/mnm",
+          "sg_num_001": 136,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 59,
+        "valid": true,
+        "h_pa": -8.676130952054327,
+        "nsteps": 49,
+        "cum_time_s": 84.28218650002964,
+        "sg": {
+          "sg_01": "Fm-3m",
+          "sg_num_01": 225,
+          "sg_001": "Immm",
+          "sg_num_001": 71,
+          "crystal_system_01": "cubic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      }
+    ]
+  },
+  "rss_eddp": {
+    "h_min": -8.935986880822368,
+    "hit_rate_50mev_top_k": 0.08,
+    "unique_low_e_100mev": 1,
+    "al_time_s": 127.11207924992777,
+    "screen_time_s": 42.74739345803391,
+    "verify_time_s": 21.1952510420233,
+    "wall_time_s": 191.054723749985,
+    "sg_degrade_rate": 0.28,
+    "high_sym_01_rate": 0.84,
+    "high_sym_001_rate": 0.76,
+    "al_meta": {
+      "total_al_time_s": 127.11207924992777,
+      "init_data_time_s": 16.87711141689215,
+      "oracle_eval_steps": 1350,
+      "final_pool_size": 291,
+      "final_val_rmse_mev": 265.3761879105102,
+      "best_low_e_val_rmse_mev": 39.276092033599745,
+      "final_low_e_val_rmse_mev": 54.23041818968078,
+      "final_val_force_rmse_eva": 2.197719362039605,
+      "final_holdout_rmse_mev": 128.70083461349495,
+      "final_holdout_mae_mev": 114.3606284242504,
+      "history": [
+        {
+          "round": 0,
+          "n_pool": 113,
+          "train_rmse_mev": 97.7149065825524,
+          "val_rmse_mev": 326.4965414488238,
+          "low_e_val_rmse_mev": 227.42613231862222,
+          "val_force_rmse_eva": 2.564476261370416,
+          "holdout_rmse_mev": 184.37695967306752,
+          "holdout_mae_mev": 150.33361194648933,
+          "n_active_models": 2,
+          "fit_time_s": 8.63041866698768,
+          "nnls_weights": [
+            0.4283975504404569,
+            0.0,
+            0.0,
+            0.0,
+            0.571602449559543,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "round": 1,
+          "n_pool": 169,
+          "n_added": 64,
+          "train_rmse_mev": 114.90193597441704,
+          "val_rmse_mev": 172.18673660728874,
+          "low_e_val_rmse_mev": 39.276092033599745,
+          "val_force_rmse_eva": 2.3442533464539754,
+          "holdout_rmse_mev": 128.70083461349495,
+          "holdout_mae_mev": 114.3606284242504,
+          "n_active_models": 2,
+          "fit_time_s": 11.01610229210928,
+          "round_time_s": 24.997443875065073,
+          "nnls_weights": [
+            0.0,
+            0.0,
+            0.402876251758942,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.597123748241058,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "round": 2,
+          "n_pool": 227,
+          "n_added": 61,
+          "train_rmse_mev": 201.04134895510455,
+          "val_rmse_mev": 280.85460495467083,
+          "low_e_val_rmse_mev": 81.01856800623739,
+          "val_force_rmse_eva": 2.320873661933554,
+          "holdout_rmse_mev": 190.16402706911055,
+          "holdout_mae_mev": 149.91829173644572,
+          "n_active_models": 4,
+          "fit_time_s": 14.423522583092563,
+          "round_time_s": 28.397735250066034,
+          "nnls_weights": [
+            0.0,
+            0.0,
+            0.4396426387006436,
+            0.0,
+            0.01646582746599195,
+            0.0,
+            0.0,
+            0.5143383984026156,
+            0.0,
+            0.029553135430748802,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "round": 3,
+          "n_pool": 291,
+          "n_added": 64,
+          "train_rmse_mev": 206.4541098140292,
+          "val_rmse_mev": 265.3761879105102,
+          "low_e_val_rmse_mev": 54.23041818968078,
+          "val_force_rmse_eva": 2.197719362039605,
+          "holdout_rmse_mev": 152.42616490372765,
+          "holdout_mae_mev": 130.99420195079364,
+          "n_active_models": 3,
+          "fit_time_s": 18.714823917020112,
+          "round_time_s": 33.35944783396553,
+          "nnls_weights": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.12391890069597748,
+            0.0,
+            0.0,
+            0.0,
+            0.44116977846538,
+            0.0,
+            0.4349113208386426,
+            0.0
+          ]
+        }
+      ],
+      "uncertainty_calibration": [
+        {
+          "true_e_pa": -8.807731426243775,
+          "pred_e_pa": -8.623490170094367,
+          "abs_err_mev": 184.24125614940698,
+          "std_mev": 141.9996783999482
+        },
+        {
+          "true_e_pa": -8.79323006110046,
+          "pred_e_pa": -8.592389272600824,
+          "abs_err_mev": 200.8407884996354,
+          "std_mev": 138.55830934161838
+        },
+        {
+          "true_e_pa": -8.720094320198656,
+          "pred_e_pa": -8.580823690500077,
+          "abs_err_mev": 139.2706296985781,
+          "std_mev": 102.47536226961677
+        },
+        {
+          "true_e_pa": -8.646553242701364,
+          "pred_e_pa": -8.748901415988444,
+          "abs_err_mev": 102.3481732870799,
+          "std_mev": 61.4034679777414
+        },
+        {
+          "true_e_pa": -8.642353145788823,
+          "pred_e_pa": -8.741074400085862,
+          "abs_err_mev": 98.7212542970397,
+          "std_mev": 60.92638435492198
+        },
+        {
+          "true_e_pa": -8.51188567201007,
+          "pred_e_pa": -8.452783337835768,
+          "abs_err_mev": 59.102334174301774,
+          "std_mev": 81.36611459961259
+        },
+        {
+          "true_e_pa": -8.746075888512161,
+          "pred_e_pa": -8.64358168518354,
+          "abs_err_mev": 102.49420332862276,
+          "std_mev": 30.719622920888053
+        },
+        {
+          "true_e_pa": -8.7449944525788,
+          "pred_e_pa": -8.647512948065884,
+          "abs_err_mev": 97.48150451291455,
+          "std_mev": 31.5432630318434
+        },
+        {
+          "true_e_pa": -8.573067652475883,
+          "pred_e_pa": -8.43656014362209,
+          "abs_err_mev": 136.5075088537928,
+          "std_mev": 41.83117787710161
+        },
+        {
+          "true_e_pa": -8.227129268525074,
+          "pred_e_pa": -8.330544374964322,
+          "abs_err_mev": 103.41510643924916,
+          "std_mev": 17.622499591565877
+        },
+        {
+          "true_e_pa": -8.223005237436874,
+          "pred_e_pa": -8.33212827516494,
+          "abs_err_mev": 109.1230377280669,
+          "std_mev": 17.034043787326006
+        },
+        {
+          "true_e_pa": -8.361186505452467,
+          "pred_e_pa": -8.553967772619155,
+          "abs_err_mev": 192.78126716668828,
+          "std_mev": 34.58838190389948
+        },
+        {
+          "true_e_pa": -8.364582414984417,
+          "pred_e_pa": -8.552401541390475,
+          "abs_err_mev": 187.81912640605825,
+          "std_mev": 34.006553121405865
+        },
+        {
+          "true_e_pa": -8.235883524938751,
+          "pred_e_pa": -8.405774368794807,
+          "abs_err_mev": 169.8908438560558,
+          "std_mev": 58.35731443104279
+        },
+        {
+          "true_e_pa": -8.67613138923401,
+          "pred_e_pa": -8.689036566029321,
+          "abs_err_mev": 12.90517679531078,
+          "std_mev": 44.604564363224576
+        },
+        {
+          "true_e_pa": -8.675238490424343,
+          "pred_e_pa": -8.685303057082647,
+          "abs_err_mev": 10.064566658302946,
+          "std_mev": 44.091113645957506
+        },
+        {
+          "true_e_pa": -8.590838740279159,
+          "pred_e_pa": -8.627962645640311,
+          "abs_err_mev": 37.12390536115251,
+          "std_mev": 12.257095511500111
+        }
+      ],
+      "charged_al_time_s": 127.11207924992777
+    },
+    "screen_calibration": [
+      {
+        "true_e_pa": -8.62453251890957,
+        "pred_e_pa": -8.705711535040939,
+        "abs_err_mev": 81.17901613136762,
+        "std_mev": 67.39684824876136,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -8.675500553390172,
+        "pred_e_pa": -8.689387766602225,
+        "abs_err_mev": 13.887213212053476,
+        "std_mev": 44.42652631313615,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -8.664930285183603,
+        "pred_e_pa": -8.681771837808883,
+        "abs_err_mev": 16.841552625280087,
+        "std_mev": 42.55334242695365,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -8.662097685626325,
+        "pred_e_pa": -8.680387673580347,
+        "abs_err_mev": 18.289987954022518,
+        "std_mev": 39.206894601677696,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -8.611414771723853,
+        "pred_e_pa": -8.629507128801132,
+        "abs_err_mev": 18.09235707728026,
+        "std_mev": 54.283739862027446,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -8.637590915026884,
+        "pred_e_pa": -8.617226339222034,
+        "abs_err_mev": 20.364575804850443,
+        "std_mev": 28.65832679186409,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -8.452005400056063,
+        "pred_e_pa": -8.538687492825675,
+        "abs_err_mev": 86.68209276961274,
+        "std_mev": 70.8107805068308,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -8.54879546063116,
+        "pred_e_pa": -8.536166480088946,
+        "abs_err_mev": 12.628980542213952,
+        "std_mev": 85.9319476596107,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -8.116935507275036,
+        "pred_e_pa": -8.470381789724225,
+        "abs_err_mev": 353.4462824491899,
+        "std_mev": 51.18648020006068,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -8.253712436515118,
+        "pred_e_pa": -8.441748392399171,
+        "abs_err_mev": 188.03595588405386,
+        "std_mev": 28.28410843951716,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -8.322959367406858,
+        "pred_e_pa": -8.436938354891161,
+        "abs_err_mev": 113.97898748430417,
+        "std_mev": 22.51876412861561,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -8.404912636288968,
+        "pred_e_pa": -8.4346093309331,
+        "abs_err_mev": 29.69669464413253,
+        "std_mev": 59.61238961995187,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -8.28473678661569,
+        "pred_e_pa": -8.396194893205168,
+        "abs_err_mev": 111.45810658947634,
+        "std_mev": 46.10261907895286,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -8.221632505699842,
+        "pred_e_pa": -8.371533648591809,
+        "abs_err_mev": 149.90114289196654,
+        "std_mev": 59.77530848246107,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -8.209359624021397,
+        "pred_e_pa": -8.347107581631345,
+        "abs_err_mev": 137.74795760994726,
+        "std_mev": 45.73003562082253,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -8.38330890250958,
+        "pred_e_pa": -8.328469557013753,
+        "abs_err_mev": 54.83934549582633,
+        "std_mev": 18.311659290437408,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -8.334230951430284,
+        "pred_e_pa": -8.327598139745525,
+        "abs_err_mev": 6.632811684757674,
+        "std_mev": 27.22396384450922,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -8.321405615262796,
+        "pred_e_pa": -8.322143679844404,
+        "abs_err_mev": 0.738064581608929,
+        "std_mev": 118.68141039905663,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -8.369290479621684,
+        "pred_e_pa": -8.301005233703531,
+        "abs_err_mev": 68.28524591815348,
+        "std_mev": 21.38970862756184,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -8.201684446989985,
+        "pred_e_pa": -8.29664843508815,
+        "abs_err_mev": 94.9639880981638,
+        "std_mev": 88.74882863758978,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -8.040960453379096,
+        "pred_e_pa": -8.273163994453386,
+        "abs_err_mev": 232.20354107429011,
+        "std_mev": 44.38790977674427,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -8.041863408166728,
+        "pred_e_pa": -8.273151923033822,
+        "abs_err_mev": 231.2885148670946,
+        "std_mev": 44.402112388234805,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -8.043618307931455,
+        "pred_e_pa": -8.272973370299852,
+        "abs_err_mev": 229.35506236839606,
+        "std_mev": 44.537768542975535,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -8.048603333022283,
+        "pred_e_pa": -8.272666445870193,
+        "abs_err_mev": 224.06311284790922,
+        "std_mev": 43.50688451763118,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -8.041237303427692,
+        "pred_e_pa": -8.272220302954224,
+        "abs_err_mev": 230.98299952653178,
+        "std_mev": 45.17974584796,
+        "source": "screened_top_k"
+      }
+    ],
+    "prefix_best_h": [
+      null,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811,
+      -8.975455413669811
+    ],
+    "records": [
+      {
+        "rank": 0,
+        "screen_idx": 71,
+        "valid": true,
+        "h_eddp_pa": -8.705711535040939,
+        "h_pa": -8.674730722523268,
+        "eddp_std_mev": 67.39684824876136,
+        "nsteps": 8,
+        "cum_time_s": 170.14463004190475,
+        "sg": {
+          "sg_01": "P6_3/mmc",
+          "sg_num_01": 194,
+          "sg_001": "P6_3/mmc",
+          "sg_num_001": 194,
+          "crystal_system_01": "hexagonal",
+          "crystal_system_001": "hexagonal",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 1,
+        "screen_idx": 58,
+        "valid": true,
+        "h_eddp_pa": -8.689387766602225,
+        "h_pa": -8.676148963135278,
+        "eddp_std_mev": 44.42652631313615,
+        "nsteps": 2,
+        "cum_time_s": 170.26114016689826,
+        "sg": {
+          "sg_01": "Fm-3m",
+          "sg_num_01": 225,
+          "sg_001": "Fm-3m",
+          "sg_num_001": 225,
+          "crystal_system_01": "cubic",
+          "crystal_system_001": "cubic",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 2,
+        "screen_idx": 9,
+        "valid": true,
+        "h_eddp_pa": -8.681771837808883,
+        "h_pa": -8.676147316181735,
+        "eddp_std_mev": 42.55334242695365,
+        "nsteps": 6,
+        "cum_time_s": 170.53528474993072,
+        "sg": {
+          "sg_01": "Fm-3m",
+          "sg_num_01": 225,
+          "sg_001": "Fm-3m",
+          "sg_num_001": 225,
+          "crystal_system_01": "cubic",
+          "crystal_system_001": "cubic",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 3,
+        "screen_idx": 67,
+        "valid": true,
+        "h_eddp_pa": -8.680387673580347,
+        "h_pa": -8.67611354274523,
+        "eddp_std_mev": 39.206894601677696,
+        "nsteps": 5,
+        "cum_time_s": 170.77457508293446,
+        "sg": {
+          "sg_01": "Fm-3m",
+          "sg_num_01": 225,
+          "sg_001": "Fm-3m",
+          "sg_num_001": 225,
+          "crystal_system_01": "cubic",
+          "crystal_system_001": "cubic",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 4,
+        "screen_idx": 72,
+        "valid": true,
+        "h_eddp_pa": -8.629507128801132,
+        "h_pa": -8.769187674397164,
+        "eddp_std_mev": 54.283739862027446,
+        "nsteps": 55,
+        "cum_time_s": 172.5850550419418,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 5,
+        "screen_idx": 145,
+        "valid": true,
+        "h_eddp_pa": -8.617226339222034,
+        "h_pa": -8.935986880822368,
+        "eddp_std_mev": 28.65832679186409,
+        "nsteps": 24,
+        "cum_time_s": 173.43647570791654,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "rank": 6,
+        "screen_idx": 97,
+        "valid": true,
+        "h_eddp_pa": -8.538687492825675,
+        "h_pa": -8.70308358684861,
+        "eddp_std_mev": 70.8107805068308,
+        "nsteps": 55,
+        "cum_time_s": 175.02029749995563,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 7,
+        "screen_idx": 17,
+        "valid": true,
+        "h_eddp_pa": -8.536166480088946,
+        "h_pa": -8.746191606699737,
+        "eddp_std_mev": 85.9319476596107,
+        "nsteps": 55,
+        "cum_time_s": 176.57532308297232,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 8,
+        "screen_idx": 43,
+        "valid": true,
+        "h_eddp_pa": -8.470381789724225,
+        "h_pa": -8.831444963908025,
+        "eddp_std_mev": 51.18648020006068,
+        "nsteps": 33,
+        "cum_time_s": 177.6438301249873,
+        "sg": {
+          "sg_01": "P-3m1",
+          "sg_num_01": 164,
+          "sg_001": "C2/m",
+          "sg_num_001": 12,
+          "crystal_system_01": "trigonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "rank": 9,
+        "screen_idx": 122,
+        "valid": true,
+        "h_eddp_pa": -8.441748392399171,
+        "h_pa": -8.83149456969319,
+        "eddp_std_mev": 28.28410843951716,
+        "nsteps": 36,
+        "cum_time_s": 178.81725933298003,
+        "sg": {
+          "sg_01": "C2/m",
+          "sg_num_01": 12,
+          "sg_001": "C2/m",
+          "sg_num_001": 12,
+          "crystal_system_01": "monoclinic",
+          "crystal_system_001": "monoclinic",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 10,
+        "screen_idx": 36,
+        "valid": true,
+        "h_eddp_pa": -8.436938354891161,
+        "h_pa": -8.668627648196516,
+        "eddp_std_mev": 22.51876412861561,
+        "nsteps": 20,
+        "cum_time_s": 179.53320987487677,
+        "sg": {
+          "sg_01": "P4/mmm",
+          "sg_num_01": 123,
+          "sg_001": "Pmma",
+          "sg_num_001": 51,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "rank": 11,
+        "screen_idx": 2,
+        "valid": true,
+        "h_eddp_pa": -8.4346093309331,
+        "h_pa": -8.935597063938227,
+        "eddp_std_mev": 59.61238961995187,
+        "nsteps": 27,
+        "cum_time_s": 180.4816455419641,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "rank": 12,
+        "screen_idx": 64,
+        "valid": true,
+        "h_eddp_pa": -8.396194893205168,
+        "h_pa": -8.830576009715069,
+        "eddp_std_mev": 46.10261907895286,
+        "nsteps": 26,
+        "cum_time_s": 181.34128087491263,
+        "sg": {
+          "sg_01": "P6_3/mmc",
+          "sg_num_01": 194,
+          "sg_001": "P6_3/mmc",
+          "sg_num_001": 194,
+          "crystal_system_01": "hexagonal",
+          "crystal_system_001": "hexagonal",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 13,
+        "screen_idx": 91,
+        "valid": true,
+        "h_eddp_pa": -8.371533648591809,
+        "h_pa": -8.676146833105447,
+        "eddp_std_mev": 59.77530848246107,
+        "nsteps": 47,
+        "cum_time_s": 182.9580607919488,
+        "sg": {
+          "sg_01": "Fm-3m",
+          "sg_num_01": 225,
+          "sg_001": "Fm-3m",
+          "sg_num_001": 225,
+          "crystal_system_01": "cubic",
+          "crystal_system_001": "cubic",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 14,
+        "screen_idx": 148,
+        "valid": true,
+        "h_eddp_pa": -8.347107581631345,
+        "h_pa": -8.675974813417177,
+        "eddp_std_mev": 45.73003562082253,
+        "nsteps": 41,
+        "cum_time_s": 184.40368637489155,
+        "sg": {
+          "sg_01": "Fm-3m",
+          "sg_num_01": 225,
+          "sg_001": "Immm",
+          "sg_num_001": 71,
+          "crystal_system_01": "cubic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "rank": 15,
+        "screen_idx": 88,
+        "valid": true,
+        "h_eddp_pa": -8.328469557013753,
+        "h_pa": -8.747304615044433,
+        "eddp_std_mev": 18.311659290437408,
+        "nsteps": 55,
+        "cum_time_s": 185.97048674989492,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 16,
+        "screen_idx": 76,
+        "valid": true,
+        "h_eddp_pa": -8.327598139745525,
+        "h_pa": -8.749498977001075,
+        "eddp_std_mev": 27.22396384450922,
+        "nsteps": 55,
+        "cum_time_s": 187.68369637487922,
+        "sg": {
+          "sg_01": "C2",
+          "sg_num_01": 5,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "monoclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "rank": 17,
+        "screen_idx": 38,
+        "valid": true,
+        "h_eddp_pa": -8.322143679844404,
+        "h_pa": -8.33494554252848,
+        "eddp_std_mev": 118.68141039905663,
+        "nsteps": 5,
+        "cum_time_s": 187.89772329188418,
+        "sg": {
+          "sg_01": "P4/mmm",
+          "sg_num_01": 123,
+          "sg_001": "P4/mmm",
+          "sg_num_001": 123,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 18,
+        "screen_idx": 69,
+        "valid": true,
+        "h_eddp_pa": -8.301005233703531,
+        "h_pa": -8.76026626965349,
+        "eddp_std_mev": 21.38970862756184,
+        "nsteps": 54,
+        "cum_time_s": 189.67742354189977,
+        "sg": {
+          "sg_01": "Cm",
+          "sg_num_01": 8,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "monoclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "rank": 19,
+        "screen_idx": 146,
+        "valid": true,
+        "h_eddp_pa": -8.29664843508815,
+        "h_pa": -8.334959269685582,
+        "eddp_std_mev": 88.74882863758978,
+        "nsteps": 10,
+        "cum_time_s": 190.06501820788253,
+        "sg": {
+          "sg_01": "P4/mmm",
+          "sg_num_01": 123,
+          "sg_001": "P4/mmm",
+          "sg_num_001": 123,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 20,
+        "screen_idx": 35,
+        "valid": true,
+        "h_eddp_pa": -8.273163994453386,
+        "h_pa": -8.110953524257098,
+        "eddp_std_mev": 44.38790977674427,
+        "nsteps": 4,
+        "cum_time_s": 190.21682070789393,
+        "sg": {
+          "sg_01": "I4/mmm",
+          "sg_num_01": 139,
+          "sg_001": "I4/mmm",
+          "sg_num_001": 139,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 21,
+        "screen_idx": 12,
+        "valid": true,
+        "h_eddp_pa": -8.273151923033822,
+        "h_pa": -8.110912380484068,
+        "eddp_std_mev": 44.402112388234805,
+        "nsteps": 4,
+        "cum_time_s": 190.36799729196355,
+        "sg": {
+          "sg_01": "I4/mmm",
+          "sg_num_01": 139,
+          "sg_001": "I4/mmm",
+          "sg_num_001": 139,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 22,
+        "screen_idx": 132,
+        "valid": true,
+        "h_eddp_pa": -8.272973370299852,
+        "h_pa": -8.110809881706826,
+        "eddp_std_mev": 44.537768542975535,
+        "nsteps": 6,
+        "cum_time_s": 190.5765709169209,
+        "sg": {
+          "sg_01": "I4/mmm",
+          "sg_num_01": 139,
+          "sg_001": "I4/mmm",
+          "sg_num_001": 139,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 23,
+        "screen_idx": 103,
+        "valid": true,
+        "h_eddp_pa": -8.272666445870193,
+        "h_pa": -8.111026100835085,
+        "eddp_std_mev": 43.50688451763118,
+        "nsteps": 4,
+        "cum_time_s": 190.72531424998306,
+        "sg": {
+          "sg_01": "I4/mmm",
+          "sg_num_01": 139,
+          "sg_001": "I4/mmm",
+          "sg_num_001": 139,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 24,
+        "screen_idx": 27,
+        "valid": true,
+        "h_eddp_pa": -8.272220302954224,
+        "h_pa": -8.111107789179593,
+        "eddp_std_mev": 45.17974584796,
+        "nsteps": 10,
+        "cum_time_s": 191.05178904195782,
+        "sg": {
+          "sg_01": "I4/mmm",
+          "sg_num_01": 139,
+          "sg_001": "I4/mmm",
+          "sg_num_001": 139,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      }
+    ]
+  },
+  "diffusion_raw": {
+    "h_min": -8.970667308165078,
+    "hit_rate_50mev": 0.8833333333333333,
+    "wall_time_s": 45.135685791959986,
+    "sg_degrade_rate": 0.9833333333333333,
+    "high_sym_01_rate": 1.0,
+    "high_sym_001_rate": 0.9,
+    "records": [
+      {
+        "idx": 0,
+        "valid": true,
+        "h_pa": -8.934812690245009,
+        "d_min": 1.9662630765663387,
+        "cum_time_s": 0.7522614298659998,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 1,
+        "valid": true,
+        "h_pa": -8.935260368767034,
+        "d_min": 1.9699200377674684,
+        "cum_time_s": 1.5045228597319995,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 2,
+        "valid": true,
+        "h_pa": -8.934658196838146,
+        "d_min": 1.9634731863247774,
+        "cum_time_s": 2.2567842895979995,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 3,
+        "valid": true,
+        "h_pa": -8.934323467149424,
+        "d_min": 1.972662883735271,
+        "cum_time_s": 3.009045719463999,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pm",
+          "sg_num_001": 6,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 4,
+        "valid": true,
+        "h_pa": -8.935277534544747,
+        "d_min": 1.9659365816698855,
+        "cum_time_s": 3.761307149329999,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 5,
+        "valid": true,
+        "h_pa": -8.934812175888018,
+        "d_min": 1.966596959175508,
+        "cum_time_s": 4.513568579195999,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pm",
+          "sg_num_001": 6,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 6,
+        "valid": true,
+        "h_pa": -8.934382359827278,
+        "d_min": 1.9661836202349667,
+        "cum_time_s": 5.2658300090619985,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 7,
+        "valid": true,
+        "h_pa": -8.93490877442746,
+        "d_min": 1.9690571448174463,
+        "cum_time_s": 6.018091438927998,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 8,
+        "valid": true,
+        "h_pa": -8.651974977881087,
+        "d_min": 1.73120378523885,
+        "cum_time_s": 6.770352868793998,
+        "sg": {
+          "sg_01": "Cm",
+          "sg_num_01": 8,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "monoclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 9,
+        "valid": true,
+        "h_pa": -8.934543369149845,
+        "d_min": 1.9575349250461291,
+        "cum_time_s": 7.522614298659998,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 10,
+        "valid": true,
+        "h_pa": -8.934042135705424,
+        "d_min": 1.9577330648417963,
+        "cum_time_s": 8.274875728525997,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 11,
+        "valid": true,
+        "h_pa": -8.970440408793555,
+        "d_min": 1.9401315110029451,
+        "cum_time_s": 9.027137158391998,
+        "sg": {
+          "sg_01": "I4_1/amd",
+          "sg_num_01": 141,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 12,
+        "valid": true,
+        "h_pa": -8.933892457489577,
+        "d_min": 1.9726306737804191,
+        "cum_time_s": 9.779398588257997,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pm",
+          "sg_num_001": 6,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 13,
+        "valid": true,
+        "h_pa": -8.93490833347139,
+        "d_min": 1.9689839278553394,
+        "cum_time_s": 10.531660018123997,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 14,
+        "valid": true,
+        "h_pa": -8.898006888174002,
+        "d_min": 1.8038506175138775,
+        "cum_time_s": 11.283921447989997,
+        "sg": {
+          "sg_01": "Pmmn",
+          "sg_num_01": 59,
+          "sg_001": "Pmm2",
+          "sg_num_001": 25,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 15,
+        "valid": true,
+        "h_pa": -8.934548952862196,
+        "d_min": 1.9568879085595825,
+        "cum_time_s": 12.036182877855996,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Amm2",
+          "sg_num_001": 38,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 16,
+        "valid": true,
+        "h_pa": -8.812083503161906,
+        "d_min": 1.9398567882662476,
+        "cum_time_s": 12.788444307721996,
+        "sg": {
+          "sg_01": "R-3m",
+          "sg_num_01": 166,
+          "sg_001": "Pm",
+          "sg_num_001": 6,
+          "crystal_system_01": "trigonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 17,
+        "valid": true,
+        "h_pa": -8.935177950582842,
+        "d_min": 1.9613915367003452,
+        "cum_time_s": 13.540705737587995,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 18,
+        "valid": true,
+        "h_pa": -8.970455611363931,
+        "d_min": 1.9465130888273854,
+        "cum_time_s": 14.292967167453996,
+        "sg": {
+          "sg_01": "I4_1/amd",
+          "sg_num_01": 141,
+          "sg_001": "Cc",
+          "sg_num_001": 9,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 19,
+        "valid": true,
+        "h_pa": -8.935110897342543,
+        "d_min": 1.9632247201282873,
+        "cum_time_s": 15.045228597319996,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 20,
+        "valid": true,
+        "h_pa": -8.815197682127058,
+        "d_min": 1.9455078109394421,
+        "cum_time_s": 15.797490027185995,
+        "sg": {
+          "sg_01": "R-3m",
+          "sg_num_01": 166,
+          "sg_001": "Pm",
+          "sg_num_001": 6,
+          "crystal_system_01": "trigonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 21,
+        "valid": true,
+        "h_pa": -8.817286189115613,
+        "d_min": 1.969429096372243,
+        "cum_time_s": 16.549751457051993,
+        "sg": {
+          "sg_01": "R-3m",
+          "sg_num_01": 166,
+          "sg_001": "Cm",
+          "sg_num_001": 8,
+          "crystal_system_01": "trigonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 22,
+        "valid": true,
+        "h_pa": -8.934614235437031,
+        "d_min": 1.967848749652935,
+        "cum_time_s": 17.302012886917996,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 23,
+        "valid": true,
+        "h_pa": -8.935601228862113,
+        "d_min": 1.9646110549577958,
+        "cum_time_s": 18.054274316783996,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 24,
+        "valid": true,
+        "h_pa": -8.969415999477585,
+        "d_min": 1.940221699449627,
+        "cum_time_s": 18.806535746649995,
+        "sg": {
+          "sg_01": "I4_1/amd",
+          "sg_num_01": 141,
+          "sg_001": "C2/c",
+          "sg_num_001": 15,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 25,
+        "valid": true,
+        "h_pa": -8.970176563141289,
+        "d_min": 1.9517488992062944,
+        "cum_time_s": 19.558797176515995,
+        "sg": {
+          "sg_01": "I4_1/amd",
+          "sg_num_01": 141,
+          "sg_001": "Cc",
+          "sg_num_001": 9,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 26,
+        "valid": true,
+        "h_pa": -8.933028114302447,
+        "d_min": 1.962179361481033,
+        "cum_time_s": 20.311058606381994,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 27,
+        "valid": true,
+        "h_pa": -8.935310761702832,
+        "d_min": 1.9659730322293214,
+        "cum_time_s": 21.063320036247994,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 28,
+        "valid": true,
+        "h_pa": -8.935009854349353,
+        "d_min": 1.965898267406716,
+        "cum_time_s": 21.815581466113994,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 29,
+        "valid": true,
+        "h_pa": -8.933864392316755,
+        "d_min": 1.9681680328317088,
+        "cum_time_s": 22.567842895979993,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 30,
+        "valid": true,
+        "h_pa": -8.935467669389464,
+        "d_min": 1.9688322646305312,
+        "cum_time_s": 23.320104325845993,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 31,
+        "valid": true,
+        "h_pa": -8.970667308165078,
+        "d_min": 1.947625278643387,
+        "cum_time_s": 24.072365755711992,
+        "sg": {
+          "sg_01": "I4_1/amd",
+          "sg_num_01": 141,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 32,
+        "valid": true,
+        "h_pa": -8.934661374032949,
+        "d_min": 1.973983374814765,
+        "cum_time_s": 24.82462718557799,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 33,
+        "valid": true,
+        "h_pa": -8.934466537013071,
+        "d_min": 1.9576898064150576,
+        "cum_time_s": 25.57688861544399,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 34,
+        "valid": true,
+        "h_pa": -8.935549807693786,
+        "d_min": 1.967227449272292,
+        "cum_time_s": 26.32915004530999,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 35,
+        "valid": true,
+        "h_pa": -8.970274625527287,
+        "d_min": 1.942909059482927,
+        "cum_time_s": 27.08141147517599,
+        "sg": {
+          "sg_01": "I4_1/amd",
+          "sg_num_01": 141,
+          "sg_001": "Cc",
+          "sg_num_001": 9,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 36,
+        "valid": true,
+        "h_pa": -8.935302082365821,
+        "d_min": 1.967271579184119,
+        "cum_time_s": 27.83367290504199,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 37,
+        "valid": true,
+        "h_pa": -8.815631466822344,
+        "d_min": 1.945468062874031,
+        "cum_time_s": 28.585934334907993,
+        "sg": {
+          "sg_01": "R-3m",
+          "sg_num_01": 166,
+          "sg_001": "Pm",
+          "sg_num_001": 6,
+          "crystal_system_01": "trigonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 38,
+        "valid": true,
+        "h_pa": -8.93535659902112,
+        "d_min": 1.9685686696276965,
+        "cum_time_s": 29.338195764773992,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 39,
+        "valid": true,
+        "h_pa": -8.934317543862335,
+        "d_min": 1.9732652407109263,
+        "cum_time_s": 30.090457194639992,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 40,
+        "valid": true,
+        "h_pa": -8.934889252295125,
+        "d_min": 1.964942493596614,
+        "cum_time_s": 30.84271862450599,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pm",
+          "sg_num_001": 6,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 41,
+        "valid": true,
+        "h_pa": -8.93477628566034,
+        "d_min": 1.9640902378331877,
+        "cum_time_s": 31.59498005437199,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 42,
+        "valid": true,
+        "h_pa": -8.934471471797165,
+        "d_min": 1.9659282365867161,
+        "cum_time_s": 32.34724148423799,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 43,
+        "valid": true,
+        "h_pa": -8.93463238094917,
+        "d_min": 1.9639909167845446,
+        "cum_time_s": 33.09950291410399,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 44,
+        "valid": true,
+        "h_pa": -8.93475277851706,
+        "d_min": 1.9629265711422819,
+        "cum_time_s": 33.85176434396999,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 45,
+        "valid": true,
+        "h_pa": -8.93507434087127,
+        "d_min": 1.9641789792038145,
+        "cum_time_s": 34.60402577383599,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pm",
+          "sg_num_001": 6,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 46,
+        "valid": true,
+        "h_pa": -8.934992502209228,
+        "d_min": 1.967546405522228,
+        "cum_time_s": 35.35628720370199,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 47,
+        "valid": true,
+        "h_pa": -8.935053330877206,
+        "d_min": 1.9597355441750461,
+        "cum_time_s": 36.10854863356799,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 48,
+        "valid": true,
+        "h_pa": -8.93574027490865,
+        "d_min": 1.9637172013156472,
+        "cum_time_s": 36.86081006343399,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "P4_2/mnm",
+          "sg_num_001": 136,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 49,
+        "valid": true,
+        "h_pa": -8.933997706926535,
+        "d_min": 1.9622688020108916,
+        "cum_time_s": 37.61307149329999,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 50,
+        "valid": true,
+        "h_pa": -8.934574487938807,
+        "d_min": 1.9681207330480672,
+        "cum_time_s": 38.36533292316599,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 51,
+        "valid": true,
+        "h_pa": -8.936472747636243,
+        "d_min": 1.8085667211044234,
+        "cum_time_s": 39.11759435303199,
+        "sg": {
+          "sg_01": "Fd-3m",
+          "sg_num_01": 227,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "cubic",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 52,
+        "valid": true,
+        "h_pa": -8.909428915030782,
+        "d_min": 1.8293276664707334,
+        "cum_time_s": 39.869855782897986,
+        "sg": {
+          "sg_01": "Pmmn",
+          "sg_num_01": 59,
+          "sg_001": "Pmm2",
+          "sg_num_001": 25,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 53,
+        "valid": true,
+        "h_pa": -8.969587989745902,
+        "d_min": 1.9390676178817778,
+        "cum_time_s": 40.62211721276399,
+        "sg": {
+          "sg_01": "I4_1/amd",
+          "sg_num_01": 141,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 54,
+        "valid": true,
+        "h_pa": -8.93474554886143,
+        "d_min": 1.9633783628874977,
+        "cum_time_s": 41.374378642629985,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 55,
+        "valid": true,
+        "h_pa": -8.934981525459891,
+        "d_min": 1.9618159652013036,
+        "cum_time_s": 42.12664007249599,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 56,
+        "valid": true,
+        "h_pa": -8.934309963997014,
+        "d_min": 1.9730944572485105,
+        "cum_time_s": 42.878901502361984,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 57,
+        "valid": true,
+        "h_pa": -8.934543705857818,
+        "d_min": 1.9668160708053697,
+        "cum_time_s": 43.63116293222799,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 58,
+        "valid": true,
+        "h_pa": -8.934186080399058,
+        "d_min": 1.9677961775550104,
+        "cum_time_s": 44.38342436209398,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 59,
+        "valid": true,
+        "h_pa": -8.934664234851686,
+        "d_min": 1.9730022146329775,
+        "cum_time_s": 45.135685791959986,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      }
+    ]
+  },
+  "diffusion_relaxed": {
+    "h_min": -8.971302640690892,
+    "hit_rate_50mev": 0.8833333333333333,
+    "unique_low_e_100mev": 4,
+    "gen_time_s": 45.135685791959986,
+    "relax_time_s": 16.258755541057326,
+    "wall_time_s": 61.39444133301731,
+    "sg_degrade_rate": 0.7833333333333333,
+    "high_sym_01_rate": 1.0,
+    "high_sym_001_rate": 0.9666666666666667,
+    "records": [
+      {
+        "idx": 0,
+        "valid": true,
+        "h_pa": -8.936033989576865,
+        "nsteps": 4,
+        "cum_time_s": 45.32243666704744,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 1,
+        "valid": true,
+        "h_pa": -8.935952663370555,
+        "nsteps": 2,
+        "cum_time_s": 45.43624283303507,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 2,
+        "valid": true,
+        "h_pa": -8.936047116198877,
+        "nsteps": 5,
+        "cum_time_s": 45.6591980420053,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Amm2",
+          "sg_num_001": 38,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 3,
+        "valid": true,
+        "h_pa": -8.936085420716397,
+        "nsteps": 6,
+        "cum_time_s": 45.918040208052844,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pm",
+          "sg_num_001": 6,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 4,
+        "valid": true,
+        "h_pa": -8.936051792691432,
+        "nsteps": 2,
+        "cum_time_s": 46.031095874961466,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 5,
+        "valid": true,
+        "h_pa": -8.935982825004121,
+        "nsteps": 3,
+        "cum_time_s": 46.177738000056706,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 6,
+        "valid": true,
+        "h_pa": -8.936058018927731,
+        "nsteps": 8,
+        "cum_time_s": 46.52470341697335,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 7,
+        "valid": true,
+        "h_pa": -8.936072391128015,
+        "nsteps": 7,
+        "cum_time_s": 46.82660883304197,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "P4_2/mnm",
+          "sg_num_001": 136,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 8,
+        "valid": true,
+        "h_pa": -8.752583257558825,
+        "nsteps": 34,
+        "cum_time_s": 47.895621167030185,
+        "sg": {
+          "sg_01": "Fmmm",
+          "sg_num_01": 69,
+          "sg_001": "C2",
+          "sg_num_001": 5,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 9,
+        "valid": true,
+        "h_pa": -8.93601942006601,
+        "nsteps": 6,
+        "cum_time_s": 48.1520077920286,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "P4_2/mnm",
+          "sg_num_001": 136,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 10,
+        "valid": true,
+        "h_pa": -8.936056955180037,
+        "nsteps": 5,
+        "cum_time_s": 48.374819083022885,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 11,
+        "valid": true,
+        "h_pa": -8.971260800610272,
+        "nsteps": 3,
+        "cum_time_s": 48.513214500038885,
+        "sg": {
+          "sg_01": "I4_1/amd",
+          "sg_num_01": 141,
+          "sg_001": "P-1",
+          "sg_num_001": 2,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 12,
+        "valid": true,
+        "h_pa": -8.936031356135642,
+        "nsteps": 4,
+        "cum_time_s": 48.69839370797854,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pm",
+          "sg_num_001": 6,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 13,
+        "valid": true,
+        "h_pa": -8.936079047116552,
+        "nsteps": 6,
+        "cum_time_s": 48.95275133301038,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "P4_2/mnm",
+          "sg_num_001": 136,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 14,
+        "valid": true,
+        "h_pa": -8.916758221601834,
+        "nsteps": 10,
+        "cum_time_s": 49.34392420796212,
+        "sg": {
+          "sg_01": "Pmmn",
+          "sg_num_01": 59,
+          "sg_001": "Pmmn",
+          "sg_num_001": 59,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 15,
+        "valid": true,
+        "h_pa": -8.936062777560883,
+        "nsteps": 4,
+        "cum_time_s": 49.5496595420409,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Amm2",
+          "sg_num_001": 38,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 16,
+        "valid": true,
+        "h_pa": -8.83282770056985,
+        "nsteps": 25,
+        "cum_time_s": 50.44940741697792,
+        "sg": {
+          "sg_01": "R-3m",
+          "sg_num_01": 166,
+          "sg_001": "Cm",
+          "sg_num_001": 8,
+          "crystal_system_01": "trigonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 17,
+        "valid": true,
+        "h_pa": -8.93601733585966,
+        "nsteps": 4,
+        "cum_time_s": 50.64103408297524,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "P4_2/mnm",
+          "sg_num_001": 136,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 18,
+        "valid": true,
+        "h_pa": -8.971111691006476,
+        "nsteps": 4,
+        "cum_time_s": 50.81644462503027,
+        "sg": {
+          "sg_01": "I4_1/amd",
+          "sg_num_01": 141,
+          "sg_001": "Cc",
+          "sg_num_001": 9,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 19,
+        "valid": true,
+        "h_pa": -8.936021217734273,
+        "nsteps": 4,
+        "cum_time_s": 51.001736916950904,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 20,
+        "valid": true,
+        "h_pa": -8.83281631854893,
+        "nsteps": 26,
+        "cum_time_s": 51.8900656249607,
+        "sg": {
+          "sg_01": "R-3m",
+          "sg_num_01": 166,
+          "sg_001": "Pm",
+          "sg_num_001": 6,
+          "crystal_system_01": "trigonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 21,
+        "valid": true,
+        "h_pa": -8.832833214647367,
+        "nsteps": 25,
+        "cum_time_s": 52.74528391705826,
+        "sg": {
+          "sg_01": "R-3m",
+          "sg_num_01": 166,
+          "sg_001": "Pm",
+          "sg_num_001": 6,
+          "crystal_system_01": "trigonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 22,
+        "valid": true,
+        "h_pa": -8.936043828274828,
+        "nsteps": 3,
+        "cum_time_s": 52.894049042020924,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 23,
+        "valid": true,
+        "h_pa": -8.935986296953006,
+        "nsteps": 2,
+        "cum_time_s": 53.00822416704614,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 24,
+        "valid": true,
+        "h_pa": -8.971267929771786,
+        "nsteps": 4,
+        "cum_time_s": 53.18870204198174,
+        "sg": {
+          "sg_01": "I4_1/amd",
+          "sg_num_01": 141,
+          "sg_001": "C2/c",
+          "sg_num_001": 15,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 25,
+        "valid": true,
+        "h_pa": -8.971249664295998,
+        "nsteps": 6,
+        "cum_time_s": 53.42932262504473,
+        "sg": {
+          "sg_01": "I4_1/amd",
+          "sg_num_01": 141,
+          "sg_001": "C2",
+          "sg_num_001": 5,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 26,
+        "valid": true,
+        "h_pa": -8.936103551790277,
+        "nsteps": 11,
+        "cum_time_s": 53.87670291704126,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "P4_2/mnm",
+          "sg_num_001": 136,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 27,
+        "valid": true,
+        "h_pa": -8.936067892008252,
+        "nsteps": 4,
+        "cum_time_s": 54.060810292023234,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 28,
+        "valid": true,
+        "h_pa": -8.936082789984473,
+        "nsteps": 7,
+        "cum_time_s": 54.358243457973,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 29,
+        "valid": true,
+        "h_pa": -8.936070729798304,
+        "nsteps": 8,
+        "cum_time_s": 54.70480599999428,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "P4_2/mnm",
+          "sg_num_001": 136,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 30,
+        "valid": true,
+        "h_pa": -8.936086054826198,
+        "nsteps": 2,
+        "cum_time_s": 54.81814145797398,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 31,
+        "valid": true,
+        "h_pa": -8.971191020888657,
+        "nsteps": 2,
+        "cum_time_s": 54.92238266696222,
+        "sg": {
+          "sg_01": "I4_1/amd",
+          "sg_num_01": 141,
+          "sg_001": "P-1",
+          "sg_num_001": 2,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 32,
+        "valid": true,
+        "h_pa": -8.936055891942171,
+        "nsteps": 6,
+        "cum_time_s": 55.18806279206183,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "P4_2/mnm",
+          "sg_num_001": 136,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 33,
+        "valid": true,
+        "h_pa": -8.936026366607473,
+        "nsteps": 4,
+        "cum_time_s": 55.375935708056204,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 34,
+        "valid": true,
+        "h_pa": -8.936079473979278,
+        "nsteps": 2,
+        "cum_time_s": 55.492011917056516,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 35,
+        "valid": true,
+        "h_pa": -8.971285210222653,
+        "nsteps": 4,
+        "cum_time_s": 55.66845254204236,
+        "sg": {
+          "sg_01": "I4_1/amd",
+          "sg_num_01": 141,
+          "sg_001": "C2/c",
+          "sg_num_001": 15,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 36,
+        "valid": true,
+        "h_pa": -8.93604597223648,
+        "nsteps": 2,
+        "cum_time_s": 55.78438454202842,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "P4_2/mnm",
+          "sg_num_001": 136,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 37,
+        "valid": true,
+        "h_pa": -8.832848212527244,
+        "nsteps": 25,
+        "cum_time_s": 56.65403008298017,
+        "sg": {
+          "sg_01": "R-3m",
+          "sg_num_01": 166,
+          "sg_001": "Pm",
+          "sg_num_001": 6,
+          "crystal_system_01": "trigonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 38,
+        "valid": true,
+        "h_pa": -8.9359664296059,
+        "nsteps": 4,
+        "cum_time_s": 56.837980875046924,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "P4_2/mnm",
+          "sg_num_001": 136,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 39,
+        "valid": true,
+        "h_pa": -8.936080685662215,
+        "nsteps": 3,
+        "cum_time_s": 56.98768500005826,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 40,
+        "valid": true,
+        "h_pa": -8.936023013179048,
+        "nsteps": 5,
+        "cum_time_s": 57.206556375022046,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 41,
+        "valid": true,
+        "h_pa": -8.936057688279707,
+        "nsteps": 4,
+        "cum_time_s": 57.409087375039235,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "P4_2/mnm",
+          "sg_num_001": 136,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 42,
+        "valid": true,
+        "h_pa": -8.936053541682929,
+        "nsteps": 7,
+        "cum_time_s": 57.70289145805873,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 43,
+        "valid": true,
+        "h_pa": -8.936035117757113,
+        "nsteps": 4,
+        "cum_time_s": 57.8878065419849,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 44,
+        "valid": true,
+        "h_pa": -8.936025079608099,
+        "nsteps": 4,
+        "cum_time_s": 58.07814191700891,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 45,
+        "valid": true,
+        "h_pa": -8.93605316654075,
+        "nsteps": 6,
+        "cum_time_s": 58.344684957992285,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Amm2",
+          "sg_num_001": 38,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 46,
+        "valid": true,
+        "h_pa": -8.936048842942922,
+        "nsteps": 2,
+        "cum_time_s": 58.46007695805747,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 47,
+        "valid": true,
+        "h_pa": -8.936033674172583,
+        "nsteps": 4,
+        "cum_time_s": 58.64483949996065,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 48,
+        "valid": true,
+        "h_pa": -8.936055014112734,
+        "nsteps": 2,
+        "cum_time_s": 58.75884408305865,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "P4_2/mnm",
+          "sg_num_001": 136,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 49,
+        "valid": true,
+        "h_pa": -8.936057907052827,
+        "nsteps": 5,
+        "cum_time_s": 58.98440337495413,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 50,
+        "valid": true,
+        "h_pa": -8.936061677985267,
+        "nsteps": 6,
+        "cum_time_s": 59.2463435420068,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 51,
+        "valid": true,
+        "h_pa": -8.938628494213416,
+        "nsteps": 6,
+        "cum_time_s": 59.43850537505932,
+        "sg": {
+          "sg_01": "Fd-3m",
+          "sg_num_01": 227,
+          "sg_001": "I-42d",
+          "sg_num_001": 122,
+          "crystal_system_01": "cubic",
+          "crystal_system_001": "tetragonal",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 52,
+        "valid": true,
+        "h_pa": -8.91664235408159,
+        "nsteps": 11,
+        "cum_time_s": 59.83798658300657,
+        "sg": {
+          "sg_01": "Pmmn",
+          "sg_num_01": 59,
+          "sg_001": "Pmmn",
+          "sg_num_001": 59,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 53,
+        "valid": true,
+        "h_pa": -8.971302640690892,
+        "nsteps": 11,
+        "cum_time_s": 60.253922207979485,
+        "sg": {
+          "sg_01": "I4_1/amd",
+          "sg_num_01": 141,
+          "sg_001": "C2/m",
+          "sg_num_001": 12,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 54,
+        "valid": true,
+        "h_pa": -8.936042190419483,
+        "nsteps": 4,
+        "cum_time_s": 60.44485099997837,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 55,
+        "valid": true,
+        "h_pa": -8.93605647859013,
+        "nsteps": 4,
+        "cum_time_s": 60.65896749997046,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 56,
+        "valid": true,
+        "h_pa": -8.93608845631323,
+        "nsteps": 7,
+        "cum_time_s": 60.973593250033446,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 57,
+        "valid": true,
+        "h_pa": -8.936013863032917,
+        "nsteps": 4,
+        "cum_time_s": 61.16179220797494,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 58,
+        "valid": true,
+        "h_pa": -8.936044330145565,
+        "nsteps": 2,
+        "cum_time_s": 61.27623054198921,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 59,
+        "valid": true,
+        "h_pa": -8.93594108263952,
+        "nsteps": 2,
+        "cum_time_s": 61.39330108300783,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "Pnnm",
+          "sg_num_001": 58,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      }
+    ]
+  }
+}

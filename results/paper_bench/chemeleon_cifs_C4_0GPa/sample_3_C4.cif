@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       C4
+_chemical_formula_sum              "C4"
+_cell_length_a       11.518263457444002
+_cell_length_b       13.649072236666223
+_cell_length_c       117.90693480466436
+_cell_angle_alpha    88.48929164236817
+_cell_angle_beta     90.51715861840458
+_cell_angle_gamma    102.86568921482652
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  C   C1        1.0  0.8825017213821411  0.21588067710399567  0.923588216304779  1.0000
+  C   C2        1.0  0.5350418686866759  0.49604550004005443  0.2045851945877075  1.0000
+  C   C3        1.0  0.5451391935348511  0.8262633085250853  0.557957112789154  1.0000
+  C   C4        1.0  0.0374567583203314  0.5083868503570553  0.4035277664661407  1.0000

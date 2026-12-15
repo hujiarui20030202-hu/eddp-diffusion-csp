@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       O4Ti2
+_chemical_formula_sum              "O4 Ti2"
+_cell_length_a       3.8181390829443393
+_cell_length_b       3.818116906680957
+_cell_length_c       5.4974169024000386
+_cell_angle_alpha    110.26832630125223
+_cell_angle_beta     110.26775833080858
+_cell_angle_gamma    90.02891786298994
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  O   O1        1.0  0.09443123638629901  0.6803179383277893  0.9293007850646972  1.0000
+  O   O2        1.0  0.4302443861961364  0.5150374174118042  0.60169917345047  1.0000
+  O   O3        1.0  0.6789275407791137  0.2646535634994507  0.10063183307647705  1.0000
+  O   O4        1.0  0.8453789353370665  0.9287940859794618  0.429777055978775  1.0000
+  Ti  Ti1       1.0  0.6379544138908385  0.7236827015876771  0.01700033806264402  1.0000
+  Ti  Ti2       1.0  0.889477252960205  0.4724937081336975  0.5174268484115601  1.0000

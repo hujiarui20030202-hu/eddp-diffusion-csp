@@ -1,0 +1,2996 @@
+{
+  "system": "C12_0GPa_Transfer",
+  "formula": "C12",
+  "pressure_gpa": 0.0,
+  "n_base": 50,
+  "n_eddp_screen": 120,
+  "n_eddp_verify": 25,
+  "h_global_min_ev_at": -9.043555504161636,
+  "rss_mace": {
+    "h_min": -8.296556974874768,
+    "hit_rate_50mev": 0.0,
+    "unique_low_e_100mev": 0,
+    "wall_time_s": 190.13378462498076,
+    "sg_degrade_rate": 0.25,
+    "high_sym_01_rate": 0.875,
+    "high_sym_001_rate": 0.875,
+    "records": [
+      {
+        "idx": 0,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 7.92399270797614,
+        "sg": null
+      },
+      {
+        "idx": 1,
+        "valid": true,
+        "h_pa": -7.681432651183421,
+        "nsteps": 55,
+        "cum_time_s": 11.308532041031867,
+        "sg": {
+          "sg_01": "P2_1/m",
+          "sg_num_01": 11,
+          "sg_001": "P2_1/m",
+          "sg_num_001": 11,
+          "crystal_system_01": "monoclinic",
+          "crystal_system_001": "monoclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 2,
+        "valid": true,
+        "h_pa": -6.685394868539862,
+        "nsteps": 55,
+        "cum_time_s": 15.111071791034192,
+        "sg": {
+          "sg_01": "P4/mmm",
+          "sg_num_01": 123,
+          "sg_001": "Cm",
+          "sg_num_001": 8,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 3,
+        "valid": true,
+        "h_pa": -7.324298677805021,
+        "nsteps": 55,
+        "cum_time_s": 18.937974750064313,
+        "sg": {
+          "sg_01": "Pnma",
+          "sg_num_01": 62,
+          "sg_001": "Pnma",
+          "sg_num_001": 62,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 4,
+        "valid": true,
+        "h_pa": -8.296556974874768,
+        "nsteps": 55,
+        "cum_time_s": 22.279789166059345,
+        "sg": {
+          "sg_01": "P6_3/mmc",
+          "sg_num_01": 194,
+          "sg_001": "Cmcm",
+          "sg_num_001": 63,
+          "crystal_system_01": "hexagonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 5,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 27.117136958055198,
+        "sg": null
+      },
+      {
+        "idx": 6,
+        "valid": true,
+        "h_pa": -7.423754646260622,
+        "nsteps": 55,
+        "cum_time_s": 29.519557915977202,
+        "sg": {
+          "sg_01": "Pmna",
+          "sg_num_01": 53,
+          "sg_001": "Pbcn",
+          "sg_num_001": 60,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 7,
+        "valid": true,
+        "h_pa": -7.214938586330633,
+        "nsteps": 48,
+        "cum_time_s": 32.03930108307395,
+        "sg": {
+          "sg_01": "Immm",
+          "sg_num_01": 71,
+          "sg_001": "Immm",
+          "sg_num_001": 71,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 8,
+        "valid": true,
+        "h_pa": -8.009159309874354,
+        "nsteps": 55,
+        "cum_time_s": 35.33422004105523,
+        "sg": {
+          "sg_01": "Cmcm",
+          "sg_num_01": 63,
+          "sg_001": "Cmcm",
+          "sg_num_001": 63,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 9,
+        "valid": true,
+        "h_pa": -7.513910514026971,
+        "nsteps": 55,
+        "cum_time_s": 38.32171033299528,
+        "sg": {
+          "sg_01": "I4_1/amd",
+          "sg_num_01": 141,
+          "sg_001": "I4_1/amd",
+          "sg_num_001": 141,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 10,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 43.23202133306768,
+        "sg": null
+      },
+      {
+        "idx": 11,
+        "valid": true,
+        "h_pa": -6.925839264568359,
+        "nsteps": 55,
+        "cum_time_s": 46.39290429104585,
+        "sg": {
+          "sg_01": "Cmcm",
+          "sg_num_01": 63,
+          "sg_001": "Cmcm",
+          "sg_num_001": 63,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 12,
+        "valid": true,
+        "h_pa": -7.621403340895616,
+        "nsteps": 55,
+        "cum_time_s": 49.43842262506951,
+        "sg": {
+          "sg_01": "C2/m",
+          "sg_num_01": 12,
+          "sg_001": "C2/m",
+          "sg_num_001": 12,
+          "crystal_system_01": "monoclinic",
+          "crystal_system_001": "monoclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 13,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 52.46240416599903,
+        "sg": null
+      },
+      {
+        "idx": 14,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 56.583159125060774,
+        "sg": null
+      },
+      {
+        "idx": 15,
+        "valid": true,
+        "h_pa": -7.661342155547081,
+        "nsteps": 55,
+        "cum_time_s": 59.42480970802717,
+        "sg": {
+          "sg_01": "P-1",
+          "sg_num_01": 2,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 16,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 64.68502054107375,
+        "sg": null
+      },
+      {
+        "idx": 17,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 71.1389874999877,
+        "sg": null
+      },
+      {
+        "idx": 18,
+        "valid": true,
+        "h_pa": -7.351033798403431,
+        "nsteps": 55,
+        "cum_time_s": 73.95551316603087,
+        "sg": {
+          "sg_01": "Immm",
+          "sg_num_01": 71,
+          "sg_001": "Immm",
+          "sg_num_001": 71,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 19,
+        "valid": true,
+        "h_pa": -6.588965107994672,
+        "nsteps": 55,
+        "cum_time_s": 77.099374582991,
+        "sg": {
+          "sg_01": "Cmmm",
+          "sg_num_01": 65,
+          "sg_001": "Pnma",
+          "sg_num_001": 62,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 20,
+        "valid": true,
+        "h_pa": -6.667071760484849,
+        "nsteps": 55,
+        "cum_time_s": 79.9405329580186,
+        "sg": {
+          "sg_01": "C2/m",
+          "sg_num_01": 12,
+          "sg_001": "P2_1/m",
+          "sg_num_001": 11,
+          "crystal_system_01": "monoclinic",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 21,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 84.17112033301964,
+        "sg": null
+      },
+      {
+        "idx": 22,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 90.05341166607104,
+        "sg": null
+      },
+      {
+        "idx": 23,
+        "valid": true,
+        "h_pa": -8.047551333609823,
+        "nsteps": 55,
+        "cum_time_s": 92.95530891604722,
+        "sg": {
+          "sg_01": "P-1",
+          "sg_num_01": 2,
+          "sg_001": "P-1",
+          "sg_num_001": 2,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 24,
+        "valid": true,
+        "h_pa": -5.496224587397939,
+        "nsteps": 23,
+        "cum_time_s": 94.3151987909805,
+        "sg": {
+          "sg_01": "R-3m",
+          "sg_num_01": 166,
+          "sg_001": "R-3m",
+          "sg_num_001": 166,
+          "crystal_system_01": "trigonal",
+          "crystal_system_001": "trigonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 25,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 98.94898829096928,
+        "sg": null
+      },
+      {
+        "idx": 26,
+        "valid": true,
+        "h_pa": -7.388002911162157,
+        "nsteps": 55,
+        "cum_time_s": 101.88718083302956,
+        "sg": {
+          "sg_01": "C2/c",
+          "sg_num_01": 15,
+          "sg_001": "C2/c",
+          "sg_num_001": 15,
+          "crystal_system_01": "monoclinic",
+          "crystal_system_001": "monoclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 27,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 105.3846841660561,
+        "sg": null
+      },
+      {
+        "idx": 28,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 113.26734074996784,
+        "sg": null
+      },
+      {
+        "idx": 29,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 120.52476379100699,
+        "sg": null
+      },
+      {
+        "idx": 30,
+        "valid": true,
+        "h_pa": -6.445177730883617,
+        "nsteps": 55,
+        "cum_time_s": 123.28823595808353,
+        "sg": {
+          "sg_01": "P4/mmm",
+          "sg_num_01": 123,
+          "sg_001": "P4/mmm",
+          "sg_num_001": 123,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 31,
+        "valid": true,
+        "h_pa": -7.823584098551511,
+        "nsteps": 55,
+        "cum_time_s": 126.2905392079847,
+        "sg": {
+          "sg_01": "Cmcm",
+          "sg_num_01": 63,
+          "sg_001": "Cmc2_1",
+          "sg_num_001": 36,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 32,
+        "valid": true,
+        "h_pa": -7.975025199530774,
+        "nsteps": 55,
+        "cum_time_s": 129.10716312506702,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 33,
+        "valid": true,
+        "h_pa": -5.489494137751677,
+        "nsteps": 55,
+        "cum_time_s": 132.51392599998508,
+        "sg": {
+          "sg_01": "R-3m",
+          "sg_num_01": 166,
+          "sg_001": "R-3m",
+          "sg_num_001": 166,
+          "crystal_system_01": "trigonal",
+          "crystal_system_001": "trigonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 34,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 137.79745358298533,
+        "sg": null
+      },
+      {
+        "idx": 35,
+        "valid": true,
+        "h_pa": -7.809478418799401,
+        "nsteps": 55,
+        "cum_time_s": 140.55481783300638,
+        "sg": {
+          "sg_01": "P2_1/c",
+          "sg_num_01": 14,
+          "sg_001": "P2_1/c",
+          "sg_num_001": 14,
+          "crystal_system_01": "monoclinic",
+          "crystal_system_001": "monoclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 36,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 145.6196882079821,
+        "sg": null
+      },
+      {
+        "idx": 37,
+        "valid": true,
+        "h_pa": -7.446928274251878,
+        "nsteps": 34,
+        "cum_time_s": 147.74652137502562,
+        "sg": {
+          "sg_01": "P4_2/mnm",
+          "sg_num_01": 136,
+          "sg_001": "P4_2/mnm",
+          "sg_num_001": 136,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 38,
+        "valid": true,
+        "h_pa": -6.952295564405418,
+        "nsteps": 28,
+        "cum_time_s": 149.2738750000717,
+        "sg": {
+          "sg_01": "Immm",
+          "sg_num_01": 71,
+          "sg_001": "Immm",
+          "sg_num_001": 71,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 39,
+        "valid": true,
+        "h_pa": -7.896334080084292,
+        "nsteps": 55,
+        "cum_time_s": 152.6427302910015,
+        "sg": {
+          "sg_01": "Cmcm",
+          "sg_num_01": 63,
+          "sg_001": "Cmcm",
+          "sg_num_001": 63,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 40,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 160.87468083307613,
+        "sg": null
+      },
+      {
+        "idx": 41,
+        "valid": true,
+        "h_pa": -7.467886298699823,
+        "nsteps": 55,
+        "cum_time_s": 164.24188291607425,
+        "sg": {
+          "sg_01": "Pnma",
+          "sg_num_01": 62,
+          "sg_001": "Pmn2_1",
+          "sg_num_001": 31,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 42,
+        "valid": true,
+        "h_pa": -7.234761273532381,
+        "nsteps": 55,
+        "cum_time_s": 167.0198903749697,
+        "sg": {
+          "sg_01": "P2_1/m",
+          "sg_num_01": 11,
+          "sg_001": "P2_1/c",
+          "sg_num_001": 14,
+          "crystal_system_01": "monoclinic",
+          "crystal_system_001": "monoclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 43,
+        "valid": true,
+        "h_pa": -7.485204885830285,
+        "nsteps": 24,
+        "cum_time_s": 168.2916685830569,
+        "sg": {
+          "sg_01": "P4/mmm",
+          "sg_num_01": 123,
+          "sg_001": "P4/mmm",
+          "sg_num_001": 123,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 44,
+        "valid": true,
+        "h_pa": -8.225737499970604,
+        "nsteps": 55,
+        "cum_time_s": 171.18437266605906,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 45,
+        "valid": true,
+        "h_pa": -8.037710059529527,
+        "nsteps": 55,
+        "cum_time_s": 174.30884979106486,
+        "sg": {
+          "sg_01": "Cmmm",
+          "sg_num_01": 65,
+          "sg_001": "C2/m",
+          "sg_num_001": 12,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 46,
+        "valid": true,
+        "h_pa": -7.333275874594264,
+        "nsteps": 55,
+        "cum_time_s": 177.41056479106192,
+        "sg": {
+          "sg_01": "P6_3/mmc",
+          "sg_num_01": 194,
+          "sg_001": "P6_3/mmc",
+          "sg_num_001": 194,
+          "crystal_system_01": "hexagonal",
+          "crystal_system_001": "hexagonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 47,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 181.84878266602755,
+        "sg": null
+      },
+      {
+        "idx": 48,
+        "valid": true,
+        "h_pa": -7.231957070215981,
+        "nsteps": 55,
+        "cum_time_s": 184.99119895801414,
+        "sg": {
+          "sg_01": "Pnma",
+          "sg_num_01": 62,
+          "sg_001": "Pnma",
+          "sg_num_001": 62,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 49,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 190.1337832499994,
+        "sg": null
+      }
+    ]
+  },
+  "rss_eddp": {
+    "h_min": -8.516830772844923,
+    "hit_rate_50mev_top_k": 0.0,
+    "unique_low_e_100mev": 0,
+    "al_time_s": 0.0,
+    "screen_time_s": 36.4254433340393,
+    "verify_time_s": 65.76862233306747,
+    "wall_time_s": 102.19406566710677,
+    "sg_degrade_rate": 0.16666666666666666,
+    "high_sym_01_rate": 0.7916666666666666,
+    "high_sym_001_rate": 0.7916666666666666,
+    "al_meta": {
+      "total_al_time_s": 118.52257574989926,
+      "init_data_time_s": 21.17384545796085,
+      "oracle_eval_steps": 1269,
+      "final_pool_size": 253,
+      "final_val_rmse_mev": 179.15518352193794,
+      "best_low_e_val_rmse_mev": 18.364575173226836,
+      "final_low_e_val_rmse_mev": 40.994460855221874,
+      "final_val_force_rmse_eva": 1.193534604292458,
+      "final_holdout_rmse_mev": 2324.7808271744866,
+      "final_holdout_mae_mev": 2324.3467025264295,
+      "history": [
+        {
+          "round": 0,
+          "n_pool": 123,
+          "train_rmse_mev": 172.6705070363256,
+          "val_rmse_mev": 365.2296056831659,
+          "low_e_val_rmse_mev": 18.364575173226836,
+          "val_force_rmse_eva": 1.356474663961856,
+          "holdout_rmse_mev": 2324.7808271744866,
+          "holdout_mae_mev": 2324.3467025264295,
+          "n_active_models": 2,
+          "fit_time_s": 5.504725959035568,
+          "nnls_weights": [
+            0.9010438340331616,
+            0.09895616596683834,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "round": 1,
+          "n_pool": 165,
+          "n_added": 61,
+          "train_rmse_mev": 335.3802465906539,
+          "val_rmse_mev": 205.27589999480398,
+          "low_e_val_rmse_mev": 70.50596234276834,
+          "val_force_rmse_eva": 1.7874283134435163,
+          "holdout_rmse_mev": 94.98758997368085,
+          "holdout_mae_mev": 80.50110663553471,
+          "n_active_models": 3,
+          "fit_time_s": 8.568877832964063,
+          "round_time_s": 22.844295541988686,
+          "nnls_weights": [
+            0.0,
+            0.0,
+            0.05163336591915954,
+            0.5640046056922263,
+            0.38436202838861405,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "round": 2,
+          "n_pool": 205,
+          "n_added": 44,
+          "train_rmse_mev": 292.94226221374157,
+          "val_rmse_mev": 132.7938226408227,
+          "low_e_val_rmse_mev": 38.82456224358702,
+          "val_force_rmse_eva": 1.1982661610306522,
+          "holdout_rmse_mev": 58.50653824947113,
+          "holdout_mae_mev": 58.43477443628823,
+          "n_active_models": 7,
+          "fit_time_s": 11.122216958086938,
+          "round_time_s": 28.186291792080738,
+          "nnls_weights": [
+            0.1703408997969475,
+            0.0,
+            0.12690530848193793,
+            0.0,
+            0.005155194693938941,
+            0.0335202538698345,
+            0.0,
+            0.3102731399374614,
+            0.30198030900196565,
+            0.0,
+            0.0,
+            0.05182489421791414
+          ]
+        },
+        {
+          "round": 3,
+          "n_pool": 253,
+          "n_added": 52,
+          "train_rmse_mev": 396.6629347774996,
+          "val_rmse_mev": 179.15518352193794,
+          "low_e_val_rmse_mev": 40.994460855221874,
+          "val_force_rmse_eva": 1.193534604292458,
+          "holdout_rmse_mev": 118.85437037666448,
+          "holdout_mae_mev": 116.67208734317806,
+          "n_active_models": 5,
+          "fit_time_s": 11.463470167014748,
+          "round_time_s": 26.66902391705662,
+          "nnls_weights": [
+            0.0,
+            0.0,
+            0.2595378449611672,
+            0.0,
+            0.04804302808063393,
+            0.0,
+            0.21980111600713578,
+            0.0,
+            0.0,
+            0.0,
+            0.18020914093776985,
+            0.29240887001329313
+          ]
+        }
+      ],
+      "uncertainty_calibration": [
+        {
+          "true_e_pa": -7.681432651183421,
+          "pred_e_pa": -7.378958247756778,
+          "abs_err_mev": 302.47440342664333,
+          "std_mev": 241.14335768094966
+        },
+        {
+          "true_e_pa": -6.685394868539862,
+          "pred_e_pa": -7.233891351821213,
+          "abs_err_mev": 548.4964832813511,
+          "std_mev": 162.6612610597825
+        },
+        {
+          "true_e_pa": -7.324298677805021,
+          "pred_e_pa": -6.718365920549339,
+          "abs_err_mev": 605.9327572556808,
+          "std_mev": 331.43762871485677
+        },
+        {
+          "true_e_pa": -8.296556974874768,
+          "pred_e_pa": -8.15574396951875,
+          "abs_err_mev": 140.8130053560169,
+          "std_mev": 88.7981752172135
+        },
+        {
+          "true_e_pa": -7.423754646260622,
+          "pred_e_pa": -7.809632524916803,
+          "abs_err_mev": 385.8778786561814,
+          "std_mev": 169.90774084625872
+        },
+        {
+          "true_e_pa": -7.214938586330633,
+          "pred_e_pa": -7.409106613340672,
+          "abs_err_mev": 194.16802701003868,
+          "std_mev": 45.63021388747337
+        },
+        {
+          "true_e_pa": -8.009159309874354,
+          "pred_e_pa": -8.23596495049316,
+          "abs_err_mev": 226.8056406188078,
+          "std_mev": 21.203623036805954
+        },
+        {
+          "true_e_pa": -7.513910514026971,
+          "pred_e_pa": -7.29282354100102,
+          "abs_err_mev": 221.08697302595104,
+          "std_mev": 370.75515112897205
+        },
+        {
+          "true_e_pa": -6.925839264568359,
+          "pred_e_pa": -6.620999605612024,
+          "abs_err_mev": 304.83965895633486,
+          "std_mev": 159.01448755526073
+        },
+        {
+          "true_e_pa": -7.621403340895616,
+          "pred_e_pa": -7.161647135747255,
+          "abs_err_mev": 459.75620514836163,
+          "std_mev": 131.94844606656795
+        },
+        {
+          "true_e_pa": -7.661342155547081,
+          "pred_e_pa": -7.803897750886335,
+          "abs_err_mev": 142.5555953392544,
+          "std_mev": 60.421080165816655
+        },
+        {
+          "true_e_pa": -7.351033798403431,
+          "pred_e_pa": -7.500465617614161,
+          "abs_err_mev": 149.43181921073054,
+          "std_mev": 228.6850935420786
+        },
+        {
+          "true_e_pa": -6.588965107994672,
+          "pred_e_pa": -6.686372132781991,
+          "abs_err_mev": 97.40702478731933,
+          "std_mev": 213.26531916233614
+        },
+        {
+          "true_e_pa": -6.667071760484849,
+          "pred_e_pa": -5.55241107072738,
+          "abs_err_mev": 1114.6606897574702,
+          "std_mev": 325.3163738873372
+        },
+        {
+          "true_e_pa": -8.047551333609823,
+          "pred_e_pa": -8.135602446139748,
+          "abs_err_mev": 88.05111252992386,
+          "std_mev": 21.76206606198252
+        },
+        {
+          "true_e_pa": -5.496224587397939,
+          "pred_e_pa": -5.614732205592858,
+          "abs_err_mev": 118.50761819491969,
+          "std_mev": 130.17112130995787
+        },
+        {
+          "true_e_pa": -7.388002911162157,
+          "pred_e_pa": -7.834148517150684,
+          "abs_err_mev": 446.1456059885277,
+          "std_mev": 160.5541107987053
+        },
+        {
+          "true_e_pa": -6.445177730883617,
+          "pred_e_pa": -6.456619465735027,
+          "abs_err_mev": 11.44173485141072,
+          "std_mev": 58.44904927998828
+        },
+        {
+          "true_e_pa": -7.823584098551511,
+          "pred_e_pa": -7.788771671813571,
+          "abs_err_mev": 34.8124267379409,
+          "std_mev": 30.89058915998017
+        },
+        {
+          "true_e_pa": -7.975025199530774,
+          "pred_e_pa": -7.8892709333478495,
+          "abs_err_mev": 85.75426618292425,
+          "std_mev": 65.01829615388874
+        },
+        {
+          "true_e_pa": -5.489494137751677,
+          "pred_e_pa": -5.546260048808793,
+          "abs_err_mev": 56.76591105711518,
+          "std_mev": 125.83648344387133
+        },
+        {
+          "true_e_pa": -7.809478418799401,
+          "pred_e_pa": -7.798256937362557,
+          "abs_err_mev": 11.221481436843797,
+          "std_mev": 78.84085170541866
+        },
+        {
+          "true_e_pa": -7.446928274251878,
+          "pred_e_pa": -7.207316604494863,
+          "abs_err_mev": 239.6116697570155,
+          "std_mev": 154.34481167401364
+        },
+        {
+          "true_e_pa": -6.952295564405418,
+          "pred_e_pa": -6.777069214794622,
+          "abs_err_mev": 175.22634961079575,
+          "std_mev": 133.5822357279503
+        },
+        {
+          "true_e_pa": -7.896334080084292,
+          "pred_e_pa": -8.051092180897447,
+          "abs_err_mev": 154.75810081315444,
+          "std_mev": 45.76453882865549
+        },
+        {
+          "true_e_pa": -7.467886298699823,
+          "pred_e_pa": -7.626135388325944,
+          "abs_err_mev": 158.24908962612128,
+          "std_mev": 48.36522965603496
+        },
+        {
+          "true_e_pa": -7.234761273532381,
+          "pred_e_pa": -6.796769821173938,
+          "abs_err_mev": 437.99145235844367,
+          "std_mev": 243.6204681889911
+        },
+        {
+          "true_e_pa": -7.485204885830285,
+          "pred_e_pa": -7.787243065753008,
+          "abs_err_mev": 302.0381799227228,
+          "std_mev": 51.865077256477456
+        },
+        {
+          "true_e_pa": -8.225737499970604,
+          "pred_e_pa": -8.309784635917024,
+          "abs_err_mev": 84.04713594641915,
+          "std_mev": 41.3577676961782
+        },
+        {
+          "true_e_pa": -8.037710059529527,
+          "pred_e_pa": -8.002689371540528,
+          "abs_err_mev": 35.0206879889979,
+          "std_mev": 15.256245309573904
+        }
+      ],
+      "charged_al_time_s": 0.0,
+      "reused_from": "C4_0GPa",
+      "transfer_rmse_mev": 332.99196089189695
+    },
+    "screen_calibration": [
+      {
+        "true_e_pa": -6.535900746975564,
+        "pred_e_pa": -8.781534869185494,
+        "abs_err_mev": 2245.6341222099304,
+        "std_mev": 132.69679777129673,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -7.58481511048721,
+        "pred_e_pa": -8.61096752465591,
+        "abs_err_mev": 1026.1524141686991,
+        "std_mev": 87.51231223620437,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -7.669821617528942,
+        "pred_e_pa": -8.44807678494868,
+        "abs_err_mev": 778.2551674197388,
+        "std_mev": 72.90153815929789,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -7.6534986187316925,
+        "pred_e_pa": -8.44169192920809,
+        "abs_err_mev": 788.1933104763981,
+        "std_mev": 84.76607427560955,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -5.723362470326215,
+        "pred_e_pa": -8.259082041618482,
+        "abs_err_mev": 2535.7195712922667,
+        "std_mev": 204.01176075970685,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -7.992073056452025,
+        "pred_e_pa": -8.236501717675745,
+        "abs_err_mev": 244.42866122371973,
+        "std_mev": 48.10385626048547,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -8.020685134421962,
+        "pred_e_pa": -8.235419554380309,
+        "abs_err_mev": 214.734419958346,
+        "std_mev": 45.86245889941252,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -8.018675181565223,
+        "pred_e_pa": -8.221905806008055,
+        "abs_err_mev": 203.23062444283124,
+        "std_mev": 45.69909703796179,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -7.700112775686844,
+        "pred_e_pa": -8.185817751288548,
+        "abs_err_mev": 485.7049756017027,
+        "std_mev": 105.9245480435308,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -7.875490263809355,
+        "pred_e_pa": -8.137511902078165,
+        "abs_err_mev": 262.02163826881036,
+        "std_mev": 65.7748706698082,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -6.707340006681709,
+        "pred_e_pa": -8.117790917686554,
+        "abs_err_mev": 1410.450911004845,
+        "std_mev": 75.96405869234741,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -7.870224561749597,
+        "pred_e_pa": -8.105852422594735,
+        "abs_err_mev": 235.62786084513712,
+        "std_mev": 55.05824091896088,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -7.536924643552634,
+        "pred_e_pa": -8.098906134299805,
+        "abs_err_mev": 561.9814907471708,
+        "std_mev": 52.93200689809299,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": 4.537216798349494,
+        "pred_e_pa": -8.069489877440937,
+        "abs_err_mev": 12606.706675790429,
+        "std_mev": 283.5194953809645,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -7.7527907068489155,
+        "pred_e_pa": -8.033743358196325,
+        "abs_err_mev": 280.95265134741015,
+        "std_mev": 116.1904232933086,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -7.446956914766179,
+        "pred_e_pa": -7.996171294755842,
+        "abs_err_mev": 549.2143799896626,
+        "std_mev": 52.33062321148407,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -7.47677798521192,
+        "pred_e_pa": -7.929231405808429,
+        "abs_err_mev": 452.453420596509,
+        "std_mev": 108.18610611933404,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -6.5609014952194515,
+        "pred_e_pa": -7.920693480738083,
+        "abs_err_mev": 1359.791985518631,
+        "std_mev": 98.27404086555862,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -7.826921015658699,
+        "pred_e_pa": -7.8963728166019465,
+        "abs_err_mev": 69.45180094324736,
+        "std_mev": 26.50244943239531,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -7.327890652926237,
+        "pred_e_pa": -7.7854738748871135,
+        "abs_err_mev": 457.5832219608766,
+        "std_mev": 185.61665953461966,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -7.5958544492347615,
+        "pred_e_pa": -7.771280126590109,
+        "abs_err_mev": 175.42567735534695,
+        "std_mev": 86.1674183533962,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -7.864866935620136,
+        "pred_e_pa": -7.750518891629575,
+        "abs_err_mev": 114.34804399056138,
+        "std_mev": 87.14451307616424,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -7.8199756655715005,
+        "pred_e_pa": -7.716966949597935,
+        "abs_err_mev": 103.00871597356576,
+        "std_mev": 97.41113739831928,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": -7.474086325834296,
+        "pred_e_pa": -7.710104959273212,
+        "abs_err_mev": 236.01863343891574,
+        "std_mev": 131.70477807107613,
+        "source": "screened_top_k"
+      },
+      {
+        "true_e_pa": 18.979222035825373,
+        "pred_e_pa": -7.6796577457301565,
+        "abs_err_mev": 26658.879781555526,
+        "std_mev": 528.918320641846,
+        "source": "screened_top_k"
+      }
+    ],
+    "prefix_best_h": [
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483,
+      -8.098944045038483
+    ],
+    "records": [
+      {
+        "rank": 0,
+        "screen_idx": 48,
+        "valid": false,
+        "h_eddp_pa": -8.781534869185494,
+        "h_pa": null,
+        "eddp_std_mev": 132.69679777129673,
+        "nsteps": 55,
+        "cum_time_s": 40.147863917052746,
+        "sg": null
+      },
+      {
+        "rank": 1,
+        "screen_idx": 11,
+        "valid": true,
+        "h_eddp_pa": -8.61096752465591,
+        "h_pa": -8.081444745240733,
+        "eddp_std_mev": 87.51231223620437,
+        "nsteps": 41,
+        "cum_time_s": 42.19802533404436,
+        "sg": {
+          "sg_01": "P2/m",
+          "sg_num_01": 10,
+          "sg_001": "C2/m",
+          "sg_num_001": 12,
+          "crystal_system_01": "monoclinic",
+          "crystal_system_001": "monoclinic",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 2,
+        "screen_idx": 79,
+        "valid": true,
+        "h_eddp_pa": -8.44807678494868,
+        "h_pa": -8.114625741982412,
+        "eddp_std_mev": 72.90153815929789,
+        "nsteps": 34,
+        "cum_time_s": 43.94980233407114,
+        "sg": {
+          "sg_01": "Immm",
+          "sg_num_01": 71,
+          "sg_001": "Immm",
+          "sg_num_001": 71,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 3,
+        "screen_idx": 45,
+        "valid": true,
+        "h_eddp_pa": -8.44169192920809,
+        "h_pa": -7.859069274404437,
+        "eddp_std_mev": 84.76607427560955,
+        "nsteps": 10,
+        "cum_time_s": 44.458631959045306,
+        "sg": {
+          "sg_01": "P4_2/mmc",
+          "sg_num_01": 131,
+          "sg_001": "P4_2/mmc",
+          "sg_num_001": 131,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 4,
+        "screen_idx": 93,
+        "valid": true,
+        "h_eddp_pa": -8.259082041618482,
+        "h_pa": -8.033731251344049,
+        "eddp_std_mev": 204.01176075970685,
+        "nsteps": 55,
+        "cum_time_s": 47.798175709089264,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 5,
+        "screen_idx": 0,
+        "valid": true,
+        "h_eddp_pa": -8.236501717675745,
+        "h_pa": -8.098944045038483,
+        "eddp_std_mev": 48.10385626048547,
+        "nsteps": 18,
+        "cum_time_s": 48.7296188340988,
+        "sg": {
+          "sg_01": "Cmmm",
+          "sg_num_01": 65,
+          "sg_001": "Cmcm",
+          "sg_num_001": 63,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "rank": 6,
+        "screen_idx": 17,
+        "valid": true,
+        "h_eddp_pa": -8.235419554380309,
+        "h_pa": -8.102586655066062,
+        "eddp_std_mev": 45.86245889941252,
+        "nsteps": 28,
+        "cum_time_s": 50.12977000011597,
+        "sg": {
+          "sg_01": "Cmmm",
+          "sg_num_01": 65,
+          "sg_001": "Cmmm",
+          "sg_num_001": 65,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 7,
+        "screen_idx": 5,
+        "valid": true,
+        "h_eddp_pa": -8.221905806008055,
+        "h_pa": -8.091788407264517,
+        "eddp_std_mev": 45.69909703796179,
+        "nsteps": 24,
+        "cum_time_s": 51.35050079203211,
+        "sg": {
+          "sg_01": "C2/m",
+          "sg_num_01": 12,
+          "sg_001": "C2/c",
+          "sg_num_001": 15,
+          "crystal_system_01": "monoclinic",
+          "crystal_system_001": "monoclinic",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 8,
+        "screen_idx": 105,
+        "valid": true,
+        "h_eddp_pa": -8.185817751288548,
+        "h_pa": -8.068824798763353,
+        "eddp_std_mev": 105.9245480435308,
+        "nsteps": 55,
+        "cum_time_s": 54.021385584026575,
+        "sg": {
+          "sg_01": "P2/m",
+          "sg_num_01": 10,
+          "sg_001": "P2_1/m",
+          "sg_num_001": 11,
+          "crystal_system_01": "monoclinic",
+          "crystal_system_001": "monoclinic",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 9,
+        "screen_idx": 35,
+        "valid": true,
+        "h_eddp_pa": -8.137511902078165,
+        "h_pa": -8.075978604278646,
+        "eddp_std_mev": 65.7748706698082,
+        "nsteps": 55,
+        "cum_time_s": 56.99542458401993,
+        "sg": {
+          "sg_01": "Cccm",
+          "sg_num_01": 66,
+          "sg_001": "Cccm",
+          "sg_num_001": 66,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 10,
+        "screen_idx": 73,
+        "valid": true,
+        "h_eddp_pa": -8.117790917686554,
+        "h_pa": -7.830855617646146,
+        "eddp_std_mev": 75.96405869234741,
+        "nsteps": 55,
+        "cum_time_s": 60.214210459031165,
+        "sg": {
+          "sg_01": "P4/mmm",
+          "sg_num_01": 123,
+          "sg_001": "P2",
+          "sg_num_001": 3,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "rank": 11,
+        "screen_idx": 1,
+        "valid": true,
+        "h_eddp_pa": -8.105852422594735,
+        "h_pa": -8.09731679628406,
+        "eddp_std_mev": 55.05824091896088,
+        "nsteps": 30,
+        "cum_time_s": 61.71226966707036,
+        "sg": {
+          "sg_01": "Cmmm",
+          "sg_num_01": 65,
+          "sg_001": "Cmmm",
+          "sg_num_001": 65,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 12,
+        "screen_idx": 106,
+        "valid": true,
+        "h_eddp_pa": -8.098906134299805,
+        "h_pa": -8.066023646961158,
+        "eddp_std_mev": 52.93200689809299,
+        "nsteps": 55,
+        "cum_time_s": 65.04065908410121,
+        "sg": {
+          "sg_01": "C2/m",
+          "sg_num_01": 12,
+          "sg_001": "C2/m",
+          "sg_num_001": 12,
+          "crystal_system_01": "monoclinic",
+          "crystal_system_001": "monoclinic",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 13,
+        "screen_idx": 113,
+        "valid": true,
+        "h_eddp_pa": -8.069489877440937,
+        "h_pa": -6.763052301102469,
+        "eddp_std_mev": 283.5194953809645,
+        "nsteps": 55,
+        "cum_time_s": 68.58991800004151,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 14,
+        "screen_idx": 118,
+        "valid": true,
+        "h_eddp_pa": -8.033743358196325,
+        "h_pa": -8.101990633285807,
+        "eddp_std_mev": 116.1904232933086,
+        "nsteps": 40,
+        "cum_time_s": 70.56249029212631,
+        "sg": {
+          "sg_01": "C2/c",
+          "sg_num_01": 15,
+          "sg_001": "C2/c",
+          "sg_num_001": 15,
+          "crystal_system_01": "monoclinic",
+          "crystal_system_001": "monoclinic",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 15,
+        "screen_idx": 60,
+        "valid": true,
+        "h_eddp_pa": -7.996171294755842,
+        "h_pa": -8.01469194625046,
+        "eddp_std_mev": 52.33062321148407,
+        "nsteps": 55,
+        "cum_time_s": 74.05451470904518,
+        "sg": {
+          "sg_01": "P-1",
+          "sg_num_01": 2,
+          "sg_001": "P-1",
+          "sg_num_001": 2,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 16,
+        "screen_idx": 87,
+        "valid": true,
+        "h_eddp_pa": -7.929231405808429,
+        "h_pa": -7.792621147920637,
+        "eddp_std_mev": 108.18610611933404,
+        "nsteps": 55,
+        "cum_time_s": 77.24774304206949,
+        "sg": {
+          "sg_01": "Immm",
+          "sg_num_01": 71,
+          "sg_001": "Immm",
+          "sg_num_001": 71,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 17,
+        "screen_idx": 50,
+        "valid": true,
+        "h_eddp_pa": -7.920693480738083,
+        "h_pa": -7.798278661839693,
+        "eddp_std_mev": 98.27404086555862,
+        "nsteps": 55,
+        "cum_time_s": 80.77319379209075,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 18,
+        "screen_idx": 53,
+        "valid": true,
+        "h_eddp_pa": -7.8963728166019465,
+        "h_pa": -8.087300722989646,
+        "eddp_std_mev": 26.50244943239531,
+        "nsteps": 55,
+        "cum_time_s": 83.88583637506235,
+        "sg": {
+          "sg_01": "Cccm",
+          "sg_num_01": 66,
+          "sg_001": "Pmna",
+          "sg_num_001": 53,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "rank": 19,
+        "screen_idx": 102,
+        "valid": true,
+        "h_eddp_pa": -7.7854738748871135,
+        "h_pa": -7.68492887187197,
+        "eddp_std_mev": 185.61665953461966,
+        "nsteps": 55,
+        "cum_time_s": 86.85086170909926,
+        "sg": {
+          "sg_01": "Pnma",
+          "sg_num_01": 62,
+          "sg_001": "Pnma",
+          "sg_num_001": 62,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 20,
+        "screen_idx": 95,
+        "valid": true,
+        "h_eddp_pa": -7.771280126590109,
+        "h_pa": -8.086670329160947,
+        "eddp_std_mev": 86.1674183533962,
+        "nsteps": 55,
+        "cum_time_s": 89.62069212505594,
+        "sg": {
+          "sg_01": "Cmmm",
+          "sg_num_01": 65,
+          "sg_001": "Pbcn",
+          "sg_num_001": 60,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "rank": 21,
+        "screen_idx": 65,
+        "valid": true,
+        "h_eddp_pa": -7.750518891629575,
+        "h_pa": -8.270965925320032,
+        "eddp_std_mev": 87.14451307616424,
+        "nsteps": 55,
+        "cum_time_s": 92.87208104203455,
+        "sg": {
+          "sg_01": "I4/mmm",
+          "sg_num_01": 139,
+          "sg_001": "I4/mmm",
+          "sg_num_001": 139,
+          "crystal_system_01": "tetragonal",
+          "crystal_system_001": "tetragonal",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 22,
+        "screen_idx": 63,
+        "valid": true,
+        "h_eddp_pa": -7.716966949597935,
+        "h_pa": -8.516830772844923,
+        "eddp_std_mev": 97.41113739831928,
+        "nsteps": 55,
+        "cum_time_s": 96.21997687511612,
+        "sg": {
+          "sg_01": "C2/m",
+          "sg_num_01": 12,
+          "sg_001": "C2/m",
+          "sg_num_001": 12,
+          "crystal_system_01": "monoclinic",
+          "crystal_system_001": "monoclinic",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 23,
+        "screen_idx": 38,
+        "valid": true,
+        "h_eddp_pa": -7.710104959273212,
+        "h_pa": -7.99586029711019,
+        "eddp_std_mev": 131.70477807107613,
+        "nsteps": 55,
+        "cum_time_s": 99.06883975001983,
+        "sg": {
+          "sg_01": "Pnma",
+          "sg_num_01": 62,
+          "sg_001": "Pnma",
+          "sg_num_001": 62,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "orthorhombic",
+          "degraded": false
+        }
+      },
+      {
+        "rank": 24,
+        "screen_idx": 97,
+        "valid": true,
+        "h_eddp_pa": -7.6796577457301565,
+        "h_pa": -7.688142589748935,
+        "eddp_std_mev": 528.918320641846,
+        "nsteps": 55,
+        "cum_time_s": 102.19350625004154,
+        "sg": {
+          "sg_01": "P-1",
+          "sg_num_01": 2,
+          "sg_001": "P-1",
+          "sg_num_001": 2,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      }
+    ]
+  },
+  "diffusion_raw": {
+    "h_min": -7.992725535379175,
+    "hit_rate_50mev": 0.0,
+    "wall_time_s": 129.65450137504376,
+    "sg_degrade_rate": 0.5106382978723404,
+    "high_sym_01_rate": 0.5531914893617021,
+    "high_sym_001_rate": 0.19148936170212766,
+    "records": [
+      {
+        "idx": 0,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 1.420186750381365,
+        "cum_time_s": 2.5930900275008755,
+        "sg": {
+          "sg_01": "P3m1",
+          "sg_num_01": 156,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "trigonal",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 1,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 1.4950123616788353,
+        "cum_time_s": 5.186180055001751,
+        "sg": {
+          "sg_01": "P3m1",
+          "sg_num_01": 156,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "trigonal",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 2,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 3.0,
+        "cum_time_s": 7.7792700825026255,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 3,
+        "valid": true,
+        "h_pa": -5.336645966154595,
+        "d_min": 1.5526293746497528,
+        "cum_time_s": 10.372360110003502,
+        "sg": {
+          "sg_01": "P3m1",
+          "sg_num_01": 156,
+          "sg_001": "Cm",
+          "sg_num_001": 8,
+          "crystal_system_01": "trigonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 4,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 1.4781151444811527,
+        "cum_time_s": 12.965450137504376,
+        "sg": {
+          "sg_01": "R3m",
+          "sg_num_01": 160,
+          "sg_001": "Cm",
+          "sg_num_001": 8,
+          "crystal_system_01": "trigonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 5,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 0.2170748980450391,
+        "cum_time_s": 15.558540165005251,
+        "sg": {
+          "sg_01": "P6mm",
+          "sg_num_01": 183,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "hexagonal",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 6,
+        "valid": true,
+        "h_pa": -5.378556359458382,
+        "d_min": 1.4455942144824985,
+        "cum_time_s": 18.151630192506126,
+        "sg": {
+          "sg_01": "P3m1",
+          "sg_num_01": 156,
+          "sg_001": "Cm",
+          "sg_num_001": 8,
+          "crystal_system_01": "trigonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 7,
+        "valid": true,
+        "h_pa": -7.221403867682205,
+        "d_min": 1.5728533971264267,
+        "cum_time_s": 20.744720220007004,
+        "sg": {
+          "sg_01": "R3m",
+          "sg_num_01": 160,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "trigonal",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 8,
+        "valid": true,
+        "h_pa": -5.820394665249168,
+        "d_min": 1.5526591233671512,
+        "cum_time_s": 23.33781024750788,
+        "sg": {
+          "sg_01": "P6mm",
+          "sg_num_01": 183,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "hexagonal",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 9,
+        "valid": true,
+        "h_pa": -5.036858576421795,
+        "d_min": 1.5610498195704807,
+        "cum_time_s": 25.930900275008753,
+        "sg": {
+          "sg_01": "P6/mmm",
+          "sg_num_01": 191,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "hexagonal",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 10,
+        "valid": true,
+        "h_pa": -5.371250381577677,
+        "d_min": 1.7363923717206775,
+        "cum_time_s": 28.523990302509628,
+        "sg": {
+          "sg_01": "P6/mmm",
+          "sg_num_01": 191,
+          "sg_001": "Cm",
+          "sg_num_001": 8,
+          "crystal_system_01": "hexagonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 11,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 3.0,
+        "cum_time_s": 31.117080330010502,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 12,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 1.4105884121496965,
+        "cum_time_s": 33.71017035751138,
+        "sg": {
+          "sg_01": "P3m1",
+          "sg_num_01": 156,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "trigonal",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 13,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 3.0,
+        "cum_time_s": 36.30326038501225,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 14,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 3.0,
+        "cum_time_s": 38.89635041251313,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 15,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 3.0,
+        "cum_time_s": 41.48944044001401,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 16,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 2.6883970501314893,
+        "cum_time_s": 44.08253046751488,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 17,
+        "valid": true,
+        "h_pa": -7.992725535379175,
+        "d_min": 1.4077350436510547,
+        "cum_time_s": 46.67562049501576,
+        "sg": {
+          "sg_01": "Cmmm",
+          "sg_num_01": 65,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 18,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 3.0,
+        "cum_time_s": 49.26871052251663,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 19,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 1.3834355391567692,
+        "cum_time_s": 51.861800550017506,
+        "sg": {
+          "sg_01": "Cm",
+          "sg_num_01": 8,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "monoclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 20,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 1.3955192271022459,
+        "cum_time_s": 54.454890577518384,
+        "sg": {
+          "sg_01": "Cmm2",
+          "sg_num_01": 35,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 21,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 1.5148456905401662,
+        "cum_time_s": 57.047980605019255,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 22,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 0.19742758608840494,
+        "cum_time_s": 59.64107063252013,
+        "sg": {
+          "sg_01": "P3m1",
+          "sg_num_01": 156,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "trigonal",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 23,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 3.0,
+        "cum_time_s": 62.234160660021004,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 24,
+        "valid": true,
+        "h_pa": -4.727277492092081,
+        "d_min": 1.7077269686437602,
+        "cum_time_s": 64.82725068752188,
+        "sg": {
+          "sg_01": "P6/mmm",
+          "sg_num_01": 191,
+          "sg_001": "Cmm2",
+          "sg_num_001": 35,
+          "crystal_system_01": "hexagonal",
+          "crystal_system_001": "orthorhombic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 25,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 0.012237860361555733,
+        "cum_time_s": 67.42034071502276,
+        "sg": null
+      },
+      {
+        "idx": 26,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 1.4685925000473452,
+        "cum_time_s": 70.01343074252364,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 27,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 3.0,
+        "cum_time_s": 72.6065207700245,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 28,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 3.0,
+        "cum_time_s": 75.19961079752538,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 29,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 0.9554893264050112,
+        "cum_time_s": 77.79270082502626,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 30,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 1.4328785066518845,
+        "cum_time_s": 80.38579085252714,
+        "sg": {
+          "sg_01": "P3m1",
+          "sg_num_01": 156,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "trigonal",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 31,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 0.10279828768233895,
+        "cum_time_s": 82.97888088002802,
+        "sg": {
+          "sg_01": "Cm",
+          "sg_num_01": 8,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "monoclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 32,
+        "valid": true,
+        "h_pa": -5.451435357794902,
+        "d_min": 1.6200855932576703,
+        "cum_time_s": 85.57197090752888,
+        "sg": {
+          "sg_01": "P6/mmm",
+          "sg_num_01": 191,
+          "sg_001": "P6/mmm",
+          "sg_num_001": 191,
+          "crystal_system_01": "hexagonal",
+          "crystal_system_001": "hexagonal",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 33,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 3.0,
+        "cum_time_s": 88.16506093502976,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 34,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 2.1605985504469034,
+        "cum_time_s": 90.75815096253064,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 35,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 3.0,
+        "cum_time_s": 93.35124099003151,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 36,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 1.4952786628061212,
+        "cum_time_s": 95.94433101753239,
+        "sg": {
+          "sg_01": "R3m",
+          "sg_num_01": 160,
+          "sg_001": "Cm",
+          "sg_num_001": 8,
+          "crystal_system_01": "trigonal",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 37,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 0.003426918925944984,
+        "cum_time_s": 98.53742104503326,
+        "sg": null
+      },
+      {
+        "idx": 38,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 1.3426820100717434,
+        "cum_time_s": 101.13051107253413,
+        "sg": {
+          "sg_01": "Cm",
+          "sg_num_01": 8,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "monoclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 39,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 1.4135782363524303,
+        "cum_time_s": 103.72360110003501,
+        "sg": {
+          "sg_01": "Cm",
+          "sg_num_01": 8,
+          "sg_001": "Cm",
+          "sg_num_001": 8,
+          "crystal_system_01": "monoclinic",
+          "crystal_system_001": "monoclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 40,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 0.5719765130519127,
+        "cum_time_s": 106.31669112753589,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 41,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 1.4269804924211893,
+        "cum_time_s": 108.90978115503677,
+        "sg": {
+          "sg_01": "Cmm2",
+          "sg_num_01": 35,
+          "sg_001": "Cm",
+          "sg_num_001": 8,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "monoclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 42,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 3.0,
+        "cum_time_s": 111.50287118253763,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 43,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 0.7628574086929,
+        "cum_time_s": 114.09596121003851,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 44,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 1.468007835518266,
+        "cum_time_s": 116.68905123753939,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 45,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 1.4203918291582294,
+        "cum_time_s": 119.28214126504027,
+        "sg": {
+          "sg_01": "Cm",
+          "sg_num_01": 8,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "monoclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 46,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 0.09146838415927627,
+        "cum_time_s": 121.87523129254114,
+        "sg": null
+      },
+      {
+        "idx": 47,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 1.4387777960632417,
+        "cum_time_s": 124.46832132004201,
+        "sg": {
+          "sg_01": "Cmm2",
+          "sg_num_01": 35,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "orthorhombic",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      },
+      {
+        "idx": 48,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 1.7488762466656615,
+        "cum_time_s": 127.06141134754289,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 49,
+        "valid": false,
+        "h_pa": null,
+        "d_min": 1.4550394451616588,
+        "cum_time_s": 129.65450137504376,
+        "sg": {
+          "sg_01": "P6_3/mmc",
+          "sg_num_01": 194,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "hexagonal",
+          "crystal_system_001": "triclinic",
+          "degraded": true
+        }
+      }
+    ]
+  },
+  "diffusion_relaxed": {
+    "h_min": -9.043555504161636,
+    "hit_rate_50mev": 0.02,
+    "unique_low_e_100mev": 1,
+    "gen_time_s": 129.65450137504376,
+    "relax_time_s": 139.3185775410384,
+    "wall_time_s": 268.97307891608216,
+    "sg_degrade_rate": 0.0,
+    "high_sym_01_rate": 0.0,
+    "high_sym_001_rate": 0.0,
+    "records": [
+      {
+        "idx": 0,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 133.4608482910553,
+        "sg": null
+      },
+      {
+        "idx": 1,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 137.23718329099938,
+        "sg": null
+      },
+      {
+        "idx": 2,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 0,
+        "cum_time_s": 137.26986212504562,
+        "sg": null
+      },
+      {
+        "idx": 3,
+        "valid": true,
+        "h_pa": -7.513952691698447,
+        "nsteps": 55,
+        "cum_time_s": 142.09325525001623,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 4,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 146.46851166605484,
+        "sg": null
+      },
+      {
+        "idx": 5,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 151.26411408302374,
+        "sg": null
+      },
+      {
+        "idx": 6,
+        "valid": true,
+        "h_pa": -7.146195749038405,
+        "nsteps": 55,
+        "cum_time_s": 156.72596133302432,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 7,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 161.9071895830566,
+        "sg": null
+      },
+      {
+        "idx": 8,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 166.28882733301725,
+        "sg": null
+      },
+      {
+        "idx": 9,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 170.60134279099293,
+        "sg": null
+      },
+      {
+        "idx": 10,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 175.0523573330138,
+        "sg": null
+      },
+      {
+        "idx": 11,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 0,
+        "cum_time_s": 175.23596116597764,
+        "sg": null
+      },
+      {
+        "idx": 12,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 179.6866760830162,
+        "sg": null
+      },
+      {
+        "idx": 13,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 0,
+        "cum_time_s": 179.77049945807084,
+        "sg": null
+      },
+      {
+        "idx": 14,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 0,
+        "cum_time_s": 180.04640458303038,
+        "sg": null
+      },
+      {
+        "idx": 15,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 0,
+        "cum_time_s": 180.08572091604583,
+        "sg": null
+      },
+      {
+        "idx": 16,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 182.27136479096953,
+        "sg": null
+      },
+      {
+        "idx": 17,
+        "valid": true,
+        "h_pa": -8.930878719572199,
+        "nsteps": 55,
+        "cum_time_s": 186.58282854105346,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 18,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 0,
+        "cum_time_s": 186.6900809580693,
+        "sg": null
+      },
+      {
+        "idx": 19,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 190.71415729098953,
+        "sg": null
+      },
+      {
+        "idx": 20,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 194.45361970807426,
+        "sg": null
+      },
+      {
+        "idx": 21,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 197.51835533301346,
+        "sg": null
+      },
+      {
+        "idx": 22,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 201.2013590830611,
+        "sg": null
+      },
+      {
+        "idx": 23,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 0,
+        "cum_time_s": 201.56335937499534,
+        "sg": null
+      },
+      {
+        "idx": 24,
+        "valid": true,
+        "h_pa": -9.043555504161636,
+        "nsteps": 55,
+        "cum_time_s": 205.95308374997694,
+        "sg": {
+          "sg_01": "P1",
+          "sg_num_01": 1,
+          "sg_001": "P1",
+          "sg_num_001": 1,
+          "crystal_system_01": "triclinic",
+          "crystal_system_001": "triclinic",
+          "degraded": false
+        }
+      },
+      {
+        "idx": 25,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 209.6199935830664,
+        "sg": null
+      },
+      {
+        "idx": 26,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 5,
+        "cum_time_s": 209.77413383300882,
+        "sg": null
+      },
+      {
+        "idx": 27,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 0,
+        "cum_time_s": 209.84834337502252,
+        "sg": null
+      },
+      {
+        "idx": 28,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 0,
+        "cum_time_s": 210.12591770803556,
+        "sg": null
+      },
+      {
+        "idx": 29,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 213.1899276250042,
+        "sg": null
+      },
+      {
+        "idx": 30,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 216.5888570829993,
+        "sg": null
+      },
+      {
+        "idx": 31,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 219.86267241602764,
+        "sg": null
+      },
+      {
+        "idx": 32,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 224.02338845806662,
+        "sg": null
+      },
+      {
+        "idx": 33,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 0,
+        "cum_time_s": 224.0515807500342,
+        "sg": null
+      },
+      {
+        "idx": 34,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 227.28592179098632,
+        "sg": null
+      },
+      {
+        "idx": 35,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 0,
+        "cum_time_s": 227.3933213329874,
+        "sg": null
+      },
+      {
+        "idx": 36,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 231.12448037497234,
+        "sg": null
+      },
+      {
+        "idx": 37,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 234.94236345798708,
+        "sg": null
+      },
+      {
+        "idx": 38,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 238.3236141250236,
+        "sg": null
+      },
+      {
+        "idx": 39,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 241.9753834999865,
+        "sg": null
+      },
+      {
+        "idx": 40,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 25,
+        "cum_time_s": 242.847947207978,
+        "sg": null
+      },
+      {
+        "idx": 41,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 246.73199858306907,
+        "sg": null
+      },
+      {
+        "idx": 42,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 38,
+        "cum_time_s": 247.92471420799848,
+        "sg": null
+      },
+      {
+        "idx": 43,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 250.41256637498736,
+        "sg": null
+      },
+      {
+        "idx": 44,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 253.74797037499957,
+        "sg": null
+      },
+      {
+        "idx": 45,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 257.31802720797714,
+        "sg": null
+      },
+      {
+        "idx": 46,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 260.9979478750611,
+        "sg": null
+      },
+      {
+        "idx": 47,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 265.1305901660817,
+        "sg": null
+      },
+      {
+        "idx": 48,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 55,
+        "cum_time_s": 268.1914115410764,
+        "sg": null
+      },
+      {
+        "idx": 49,
+        "valid": false,
+        "h_pa": null,
+        "nsteps": 13,
+        "cum_time_s": 268.9730661250651,
+        "sg": null
+      }
+    ]
+  }
+}
